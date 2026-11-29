@@ -16,53 +16,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:15",
+    "final_checked_at": "2026-11-29 13:39:01",
     "matched_targets": [
       "گندله - چادرملو"
-    ]
-  },
-  {
-    "supplier": "شرکت معدنی وصنعتی چادرملو",
-    "producer": "شرکت معدنی وصنعتی چادرملو",
-    "product": "کنسانتره سنگ آهن",
-    "symbol": "CHMI-OAIOC-00",
-    "date": "1405/09/08",
-    "base_price": "148165",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "40000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت معدنی وصنعتی چادرملو",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:15",
-    "matched_targets": [
-      "کنسانتره - چادرملو"
-    ]
-  },
-  {
-    "supplier": "شرکت معدنی وصنعتی چادرملو",
-    "producer": "شرکت معدنی وصنعتی چادرملو",
-    "product": "کنسانتره سنگ آهن",
-    "symbol": "CHMI-OAIOC-00",
-    "date": "1405/09/08",
-    "base_price": "148165",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "60000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت معدنی وصنعتی چادرملو",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:15",
-    "matched_targets": [
-      "کنسانتره - چادرملو"
     ]
   },
   {
@@ -82,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:15",
+    "final_checked_at": "2026-11-29 13:39:01",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -104,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:15",
+    "final_checked_at": "2026-11-29 13:39:01",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -126,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:15",
+    "final_checked_at": "2026-11-29 13:39:01",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -148,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:19",
+    "final_checked_at": "2026-11-29 13:39:05",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -170,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:19",
+    "final_checked_at": "2026-11-29 13:39:05",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -192,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:19",
+    "final_checked_at": "2026-11-29 13:39:05",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -214,7 +170,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:32",
+    "final_checked_at": "2026-11-29 13:39:17",
     "matched_targets": [
       "آهن اسفنجی - فولاد بافق"
     ]
@@ -236,7 +192,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:32",
+    "final_checked_at": "2026-11-29 13:39:17",
     "matched_targets": [
       "آهن اسفنجی - شادگان"
     ]
@@ -258,7 +214,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:36",
+    "final_checked_at": "2026-11-29 13:39:21",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -280,7 +236,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:36",
+    "final_checked_at": "2026-11-29 13:39:21",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -302,9 +258,449 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-11-29 13:23:36",
+    "final_checked_at": "2026-11-29 13:39:21",
     "matched_targets": [
       "آهن اسفنجی - سازمان توسعه و نوسازی معادن و صنایع معدنی ایران"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "کنسانتره سنگ آهن",
+    "symbol": "CHMI-OAIOC-00",
+    "date": "1405/09/08",
+    "base_price": "148165",
+    "final_price": "148165",
+    "diff_percent": 0.0,
+    "volume": "40000",
+    "demand": "20000",
+    "traded_volume": "20000",
+    "settlement": "نقدی",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "کنسانتره - چادرملو"
+    ]
+  },
+  {
+    "supplier": "صنعتی و معدنی اپال پارسیان سنگان",
+    "producer": "صنعتی و معدنی اپال پارسیان سنگان",
+    "product": "گندله سنگ آهن",
+    "symbol": "SMO-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "211813",
+    "final_price": "211813",
+    "diff_percent": 0.0,
+    "volume": "20000",
+    "demand": "7000",
+    "traded_volume": "7000",
+    "settlement": "نقدی",
+    "broker": "باهنر",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - اپال"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گهر زمین (سنگ آهن گهر زمین)",
+    "producer": "معدنی و صنعتی گهر زمین (سنگ آهن گهر زمین)",
+    "product": "گندله سنگ آهن",
+    "symbol": "GHZ-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "220556",
+    "final_price": "220556",
+    "diff_percent": 0.0,
+    "volume": "80000",
+    "demand": "48000",
+    "traded_volume": "48000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - گهر زمین"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "222739",
+    "final_price": "222739",
+    "diff_percent": 0.0,
+    "volume": "25000",
+    "demand": "10000",
+    "traded_volume": "10000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "222739",
+    "final_price": "222739",
+    "diff_percent": 0.0,
+    "volume": "30000",
+    "demand": "18000",
+    "traded_volume": "18000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "صنعتی و معدنی توسعه فراگیر سناباد (صنعتی و معدنی توسعه ملی)",
+    "producer": "صنعتی و معدنی توسعه فراگیر سناباد (صنعتی و معدنی توسعه ملی)",
+    "product": "گندله سنگ آهن",
+    "symbol": "NIMI-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "205973",
+    "final_price": "205973",
+    "diff_percent": 0.0,
+    "volume": "10000",
+    "demand": "2000",
+    "traded_volume": "2000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک کشاورزی",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - سناباد"
+    ]
+  },
+  {
+    "supplier": "فولاد شرق کاوه",
+    "producer": "فولاد شرق کاوه",
+    "product": "کنسانتره سنگ آهن",
+    "symbol": "KAVE-OAIOC-00",
+    "date": "1405/09/08",
+    "base_price": "144762",
+    "final_price": "144762",
+    "diff_percent": 0.0,
+    "volume": "25000",
+    "demand": "5000",
+    "traded_volume": "5000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بورس بهگزین",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "کنسانتره - شرق کاوه"
+    ]
+  },
+  {
+    "supplier": "صنعتی و معدنی اپال پارسیان سنگان",
+    "producer": "صنعتی و معدنی اپال پارسیان سنگان",
+    "product": "گندله سنگ آهن",
+    "symbol": "SMO-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "211813",
+    "final_price": "211813",
+    "diff_percent": 0.0,
+    "volume": "13000",
+    "demand": "1000",
+    "traded_volume": "1000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "باهنر",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - اپال"
+    ]
+  },
+  {
+    "supplier": "صنایع معدنی فولاد سنگان خراسان",
+    "producer": "صنایع معدنی فولاد سنگان خراسان",
+    "product": "گندله سنگ آهن",
+    "symbol": "SSMI-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "211305",
+    "final_price": "211305",
+    "diff_percent": 0.0,
+    "volume": "30000",
+    "demand": "1000",
+    "traded_volume": "1000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "باهنر",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - سنگان خراسان"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "گندله سنگ آهن",
+    "symbol": "CHMI-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "206154",
+    "final_price": "206154",
+    "diff_percent": 0.0,
+    "volume": "30000",
+    "demand": "30000",
+    "traded_volume": "30000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - چادرملو"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "کنسانتره سنگ آهن",
+    "symbol": "CHMI-OAIOC-00",
+    "date": "1405/09/08",
+    "base_price": "148165",
+    "final_price": "148165",
+    "diff_percent": 0.0,
+    "volume": "60000",
+    "demand": "60000",
+    "traded_volume": "60000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "کنسانتره - چادرملو"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گهر زمین (سنگ آهن گهر زمین)",
+    "producer": "معدنی و صنعتی گهر زمین (سنگ آهن گهر زمین)",
+    "product": "گندله سنگ آهن",
+    "symbol": "GHZ-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "220556",
+    "final_price": "220556",
+    "diff_percent": 0.0,
+    "volume": "30000",
+    "demand": "30000",
+    "traded_volume": "30000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - گهر زمین"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "222739",
+    "final_price": "222739",
+    "diff_percent": 0.0,
+    "volume": "35000",
+    "demand": "21000",
+    "traded_volume": "21000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "222739",
+    "final_price": "222739",
+    "diff_percent": 0.0,
+    "volume": "40000",
+    "demand": "32000",
+    "traded_volume": "32000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:30",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "صنعتی و معدنی توسعه فراگیر سناباد (صنعتی و معدنی توسعه ملی)",
+    "producer": "صنعتی و معدنی توسعه فراگیر سناباد (صنعتی و معدنی توسعه ملی)",
+    "product": "گندله سنگ آهن",
+    "symbol": "NIMI-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "205973",
+    "final_price": "205973",
+    "diff_percent": 0.0,
+    "volume": "15000",
+    "demand": "15000",
+    "traded_volume": "15000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک کشاورزی",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:34",
+    "matched_targets": [
+      "گندله - سناباد"
+    ]
+  },
+  {
+    "supplier": "صنعتی و معدنی اپال پارسیان سنگان",
+    "producer": "صنعتی و معدنی اپال پارسیان سنگان",
+    "product": "گندله سنگ آهن",
+    "symbol": "SMO-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "211813",
+    "final_price": "211813",
+    "diff_percent": 0.0,
+    "volume": "11000",
+    "demand": "11000",
+    "traded_volume": "11000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "باهنر",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:34",
+    "matched_targets": [
+      "گندله - اپال"
+    ]
+  },
+  {
+    "supplier": "صنایع معدنی فولاد سنگان خراسان",
+    "producer": "صنایع معدنی فولاد سنگان خراسان",
+    "product": "گندله سنگ آهن",
+    "symbol": "SSMI-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "211305",
+    "final_price": "211305",
+    "diff_percent": 0.0,
+    "volume": "45000",
+    "demand": "45000",
+    "traded_volume": "45000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "باهنر",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:34",
+    "matched_targets": [
+      "گندله - سنگان خراسان"
+    ]
+  },
+  {
+    "supplier": "معادن سنگ آهن احیای سپاهان",
+    "producer": "معادن سنگ آهن احیای سپاهان",
+    "product": "کنسانتره سنگ آهن",
+    "symbol": "EHS-OAIOC-00",
+    "date": "1405/09/08",
+    "base_price": "151178",
+    "final_price": "151178",
+    "diff_percent": 0.0,
+    "volume": "16000",
+    "demand": "16000",
+    "traded_volume": "16000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "آرمان تدبیر نقش جهان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:34",
+    "matched_targets": [
+      "کنسانتره - احیای سپاهان"
+    ]
+  },
+  {
+    "supplier": "توسعه معدنی و صنعتی صبانور",
+    "producer": "توسعه معدنی و صنعتی صبانور",
+    "product": "کنسانتره سنگ آهن",
+    "symbol": "SND-OAIOC-00",
+    "date": "1405/09/08",
+    "base_price": "137197",
+    "final_price": "137197",
+    "diff_percent": 0.0,
+    "volume": "50000",
+    "demand": "50000",
+    "traded_volume": "50000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:34",
+    "matched_targets": [
+      "کنسانتره - صبانور"
+    ]
+  },
+  {
+    "supplier": "فولاد بوتیای ایرانیان",
+    "producer": "فولاد بوتیای ایرانیان",
+    "product": "گندله سنگ آهن",
+    "symbol": "BISC-PELL-00",
+    "date": "1405/09/08",
+    "base_price": "213519",
+    "final_price": "213519",
+    "diff_percent": 0.0,
+    "volume": "30000",
+    "demand": "5000",
+    "traded_volume": "5000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-11-29 13:39:34",
+    "matched_targets": [
+      "گندله - زرند"
     ]
   },
   {
