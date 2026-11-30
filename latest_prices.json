@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-01 00:07:17",
+    "final_checked_at": "2026-12-01 00:23:27",
     "matched_targets": [
       "شمش - کاوه جنوب"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-01 00:07:17",
+    "final_checked_at": "2026-12-01 00:23:27",
     "matched_targets": [
       "شمش - کاوه جنوب"
     ]
@@ -104,7 +104,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-01 00:07:42",
+    "final_checked_at": "2026-12-01 00:23:53",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -170,7 +170,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-01 00:07:42",
+    "final_checked_at": "2026-12-01 00:23:53",
     "matched_targets": [
       "کنسانتره - شرق کاوه"
     ]
@@ -258,7 +258,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-01 00:07:42",
+    "final_checked_at": "2026-12-01 00:23:53",
     "matched_targets": [
       "گندله - اپال"
     ]
@@ -302,7 +302,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-01 00:07:47",
+    "final_checked_at": "2026-12-01 00:23:57",
     "matched_targets": [
       "گندله - اپال"
     ]
@@ -324,7 +324,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:51",
+    "final_checked_at": "2026-12-01 00:24:01",
     "matched_targets": [
       "شمش - چادرملو"
     ]
@@ -346,7 +346,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - فولاد خوزستان"
     ]
@@ -368,7 +368,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:51",
+    "final_checked_at": "2026-12-01 00:24:01",
     "matched_targets": [
       "شمش - نی ریز"
     ]
@@ -390,7 +390,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:51",
+    "final_checked_at": "2026-12-01 00:24:01",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -412,7 +412,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - ذوب آهن اصفهان"
     ]
@@ -434,7 +434,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - فولاد خوزستان"
     ]
@@ -456,7 +456,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - کاوه جنوب"
     ]
@@ -478,7 +478,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - کاوه جنوب"
     ]
@@ -500,7 +500,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - ذوب آهن اصفهان"
     ]
@@ -522,7 +522,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -544,7 +544,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -566,7 +566,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - نی ریز"
     ]
@@ -588,7 +588,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - ارفع"
     ]
@@ -610,7 +610,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - ارفع"
     ]
@@ -632,7 +632,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -654,7 +654,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -676,7 +676,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -698,7 +698,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - جهان فولاد سیرجان"
     ]
@@ -720,7 +720,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:55",
+    "final_checked_at": "2026-12-01 00:24:05",
     "matched_targets": [
       "شمش - جهان فولاد سیرجان"
     ]
@@ -742,7 +742,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-01 00:07:59",
+    "final_checked_at": "2026-12-01 00:24:09",
     "matched_targets": [
       "شمش - ذوب آهن اصفهان"
     ]
