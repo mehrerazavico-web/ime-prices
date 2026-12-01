@@ -1,6 +1,6 @@
 {
-  "updated_at": "1405/09/10 - 07:16",
-  "updated_at_utc": "2026-12-01T03:46:18Z",
+  "updated_at": "1405/09/10 - 13:16",
+  "updated_at_utc": "2026-12-01T09:46:30Z",
   "bot_version": "codal-benchmarks-v1.2",
   "calendar_weeks": {
     "week_rule": "هفته تقویمی شمسی (شنبه تا جمعه) · منحصراً معاملات قطعی انجام‌شده (بدون عدم معامله و بدون قیمت پایه)",
@@ -97,9 +97,9 @@
     },
     {
       "category": "کنسانتره",
-      "current_week_avg_rial": 144742,
-      "current_week_volume_tons": 166000,
-      "current_week_trades_count": 7,
+      "current_week_avg_rial": 144743,
+      "current_week_volume_tons": 181000,
+      "current_week_trades_count": 9,
       "current_week_range": "1405/09/07 تا 1405/09/13",
       "prev_week_avg_rial": 146659,
       "prev_week_volume_tons": 173000,
@@ -108,8 +108,8 @@
       "two_weeks_ago_avg_rial": 147054,
       "weekly_change_percent": -1.31,
       "prev_week_change_percent": -0.27,
-      "total_traded_volume_tons": 166000,
-      "trades_count": 7,
+      "total_traded_volume_tons": 181000,
+      "trades_count": 9,
       "ratio_basis_week": "current_week",
       "fakhuz_codal_ratio_percent": 17.29,
       "prev_week_fakhuz_ratio_percent": 17.52,
@@ -1049,8 +1049,8 @@
       "category": "کنسانتره",
       "ime_symbol": "KAVE-OAIOC-00",
       "current_week_avg_rial": 144762,
-      "current_week_volume_tons": 20000,
-      "current_week_trades_count": 3,
+      "current_week_volume_tons": 35000,
+      "current_week_trades_count": 5,
       "prev_week_avg_rial": 146607,
       "prev_week_volume_tons": 25000,
       "prev_week_trades_count": 2,
@@ -1058,10 +1058,10 @@
       "prev_week_range": "1405/08/30 تا 1405/09/06",
       "weekly_change_percent": -1.26,
       "fakhuz_codal_ratio_percent": 17.29,
-      "total_traded_volume_tons": 20000,
-      "trades_count": 3,
+      "total_traded_volume_tons": 35000,
+      "trades_count": 5,
       "latest_price_rial": 144762,
-      "latest_date": "1405/09/09"
+      "latest_date": "1405/09/10"
     },
     "کشرق (کنسانتره)": {
       "supplier": "فولاد شرق کاوه",
@@ -1070,8 +1070,8 @@
       "category": "کنسانتره",
       "ime_symbol": "KAVE-OAIOC-00",
       "current_week_avg_rial": 144762,
-      "current_week_volume_tons": 20000,
-      "current_week_trades_count": 3,
+      "current_week_volume_tons": 35000,
+      "current_week_trades_count": 5,
       "prev_week_avg_rial": 146607,
       "prev_week_volume_tons": 25000,
       "prev_week_trades_count": 2,
@@ -1079,10 +1079,10 @@
       "prev_week_range": "1405/08/30 تا 1405/09/06",
       "weekly_change_percent": -1.26,
       "fakhuz_codal_ratio_percent": 17.29,
-      "total_traded_volume_tons": 20000,
-      "trades_count": 3,
+      "total_traded_volume_tons": 35000,
+      "trades_count": 5,
       "latest_price_rial": 144762,
-      "latest_date": "1405/09/09"
+      "latest_date": "1405/09/10"
     },
     "کنور": {
       "supplier": "توسعه معدنی و صنعتی صبانور",
@@ -4556,8 +4556,8 @@
       "category": "کنسانتره",
       "ime_symbol": "KAVE-OAIOC-00",
       "current_week_avg_rial": 144762,
-      "current_week_volume_tons": 20000,
-      "current_week_trades_count": 3,
+      "current_week_volume_tons": 35000,
+      "current_week_trades_count": 5,
       "prev_week_avg_rial": 146607,
       "prev_week_volume_tons": 25000,
       "prev_week_trades_count": 2,
@@ -4565,10 +4565,10 @@
       "prev_week_range": "1405/08/30 تا 1405/09/06",
       "weekly_change_percent": -1.26,
       "fakhuz_codal_ratio_percent": 17.29,
-      "total_traded_volume_tons": 20000,
-      "trades_count": 3,
+      "total_traded_volume_tons": 35000,
+      "trades_count": 5,
       "latest_price_rial": 144762,
-      "latest_date": "1405/09/09"
+      "latest_date": "1405/09/10"
     },
     "KHSS-DRIBRI-00": {
       "supplier": "صبا فولاد خلیج فارس",
