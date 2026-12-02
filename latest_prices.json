@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-03 02:15:13",
+    "final_checked_at": "2026-12-03 02:31:24",
     "matched_targets": [
       "تختال - فولاد خوزستان"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-03 02:15:17",
+    "final_checked_at": "2026-12-03 02:31:28",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -60,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-03 02:15:17",
+    "final_checked_at": "2026-12-03 02:31:28",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -82,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-03 02:15:17",
+    "final_checked_at": "2026-12-03 02:31:28",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -104,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-03 02:15:17",
+    "final_checked_at": "2026-12-03 02:31:28",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -126,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-03 02:15:17",
+    "final_checked_at": "2026-12-03 02:31:28",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -148,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-03 02:15:17",
+    "final_checked_at": "2026-12-03 02:31:28",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -1028,7 +1028,7 @@
     "hall": "تالار فرعی",
     "status": "بدون معامله",
     "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-02 17:37:40",
+    "final_checked_at": "2026-12-03 02:31:41",
     "matched_targets": [
       "تختال - جهان آرا"
     ]
@@ -1043,14 +1043,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "1056",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "حافظ",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:39",
+    "settlement": "فولاد روهینا جنوب",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:15",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -1065,14 +1065,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "242",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "حافظ",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:39",
+    "settlement": "فولاد روهینا جنوب",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:15",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -1087,14 +1087,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "110",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "حافظ",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:39",
+    "settlement": "فولاد روهینا جنوب",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:15",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -1109,14 +1109,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "744",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "پارسیان",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:43",
+    "settlement": "گروه صنایع فولاد صبح پارسیان",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:20",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -1131,14 +1131,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "1752",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "پارسیان",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:43",
+    "settlement": "گروه صنایع فولاد صبح پارسیان",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:20",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -1153,14 +1153,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "1080",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "کارآمد",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:43",
+    "settlement": "مجتمع فولاد ظفر بناب",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:20",
     "matched_targets": [
       "میلگرد - صنعت بناب"
     ]
@@ -1175,14 +1175,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "240",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "کارآمد",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:43",
+    "settlement": "مجتمع فولاد ظفر بناب",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:20",
     "matched_targets": [
       "میلگرد - صنعت بناب"
     ]
@@ -1197,14 +1197,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "96",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "کارآمد",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:43",
+    "settlement": "مجتمع فولاد ظفر بناب",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:24",
     "matched_targets": [
       "میلگرد - صنعت بناب"
     ]
@@ -1219,14 +1219,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "10000",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "بانک کشاورزی",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:43",
+    "settlement": "فولاد جهان آرا اروند",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:24",
     "matched_targets": [
       "تختال - جهان آرا"
     ]
@@ -1241,14 +1241,14 @@
     "final_price": null,
     "diff_percent": 0.0,
     "volume": "400",
-    "demand": "0",
+    "demand": "در انتظار رقابت",
     "traded_volume": "0",
-    "settlement": "نقدی",
-    "broker": "بانک کشاورزی",
-    "hall": "تالار صنعتی و معدنی",
-    "status": "بدون معامله",
-    "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-03 02:15:43",
+    "settlement": "فولاد جهان آرا اروند",
+    "broker": "",
+    "hall": "صنعتی",
+    "status": "در انتظار معامله",
+    "trade_status": "در انتظار معامله",
+    "final_checked_at": "2026-12-03 02:31:24",
     "matched_targets": [
       "تختال - جهان آرا"
     ]
