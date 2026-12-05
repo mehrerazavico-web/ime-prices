@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
+    "final_checked_at": "2026-12-05 13:34:56",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -38,31 +38,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
+    "final_checked_at": "2026-12-05 13:34:56",
     "matched_targets": [
       "شمش - زرند"
-    ]
-  },
-  {
-    "supplier": "فولاد روهینا جنوب",
-    "producer": "فولاد روهینا جنوب",
-    "product": "میلگرد آلیاژ 70CR2",
-    "symbol": "FROJ-AR70CR2B-00",
-    "date": "1405/09/14",
-    "base_price": "1430000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "500",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد روهینا جنوب",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
-    "matched_targets": [
-      "میلگرد - روهینا"
     ]
   },
   {
@@ -82,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
+    "final_checked_at": "2026-12-05 13:34:56",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -104,31 +82,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
+    "final_checked_at": "2026-12-05 13:34:56",
     "matched_targets": [
       "میلگرد - روهینا"
-    ]
-  },
-  {
-    "supplier": "فولاد بوتیای ایرانیان",
-    "producer": "فولاد بوتیای ایرانیان",
-    "product": "شمش بلوم (150*150) RST34-2",
-    "symbol": "BISC-BSO494X-00",
-    "date": "1405/09/14",
-    "base_price": "1040000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "750",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد بوتیای ایرانیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
-    "matched_targets": [
-      "شمش - زرند"
     ]
   },
   {
@@ -148,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
+    "final_checked_at": "2026-12-05 13:34:56",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -170,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:23",
+    "final_checked_at": "2026-12-05 13:34:56",
     "matched_targets": [
       "شمش - ذوب آهن اصفهان"
     ]
@@ -192,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -214,7 +170,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -236,7 +192,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "شمش - ارفع"
     ]
@@ -258,31 +214,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "میلگرد - سرمد"
-    ]
-  },
-  {
-    "supplier": "فولاد خوزستان",
-    "producer": "فولاد خوزستان",
-    "product": "شمش بلوم (150*150) RST34-2",
-    "symbol": "KSC-BSO494X-00",
-    "date": "1405/09/14",
-    "base_price": "1065126",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "2500",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد خوزستان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
-    "matched_targets": [
-      "شمش - فولاد خوزستان"
     ]
   },
   {
@@ -302,7 +236,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -324,7 +258,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -346,7 +280,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -368,7 +302,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:19:27",
+    "final_checked_at": "2026-12-05 13:35:00",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -390,7 +324,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:19:33",
+    "final_checked_at": "2026-12-05 13:35:06",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -434,7 +368,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:19:33",
+    "final_checked_at": "2026-12-05 13:35:06",
     "matched_targets": [
       "تختال - فولاد خوزستان"
     ]
@@ -456,9 +390,163 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:19:33",
+    "final_checked_at": "2026-12-05 13:35:06",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
+    ]
+  },
+  {
+    "supplier": "فولاد بوتیای ایرانیان",
+    "producer": "فولاد بوتیای ایرانیان",
+    "product": "شمش بلوم (150*150) RST34-2",
+    "symbol": "BISC-BSO494X-00",
+    "date": "1405/09/14",
+    "base_price": "1040000",
+    "final_price": "1040000",
+    "diff_percent": 0.0,
+    "volume": "3000",
+    "demand": "1500",
+    "traded_volume": "1500",
+    "settlement": "نقدی",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-05 13:35:06",
+    "matched_targets": [
+      "شمش - زرند"
+    ]
+  },
+  {
+    "supplier": "فولاد روهینا جنوب",
+    "producer": "فولاد روهینا جنوب",
+    "product": "میلگرد آلیاژ 70CR2",
+    "symbol": "FROJ-AR70CR2B-00",
+    "date": "1405/09/14",
+    "base_price": "1430000",
+    "final_price": "1430000",
+    "diff_percent": 0.0,
+    "volume": "500",
+    "demand": "150",
+    "traded_volume": "150",
+    "settlement": "نقدی",
+    "broker": "حافظ",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-05 13:35:06",
+    "matched_targets": [
+      "میلگرد - روهینا"
+    ]
+  },
+  {
+    "supplier": "فولاد خوزستان",
+    "producer": "فولاد خوزستان",
+    "product": "شمش بلوم (150*150) RST34-2",
+    "symbol": "KSC-BSO494X-00",
+    "date": "1405/09/14",
+    "base_price": "1065126",
+    "final_price": "1065126",
+    "diff_percent": 0.0,
+    "volume": "10000",
+    "demand": "800",
+    "traded_volume": "800",
+    "settlement": "نقدی",
+    "broker": "ستاره جنوب",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-05 13:35:06",
+    "matched_targets": [
+      "شمش - فولاد خوزستان"
+    ]
+  },
+  {
+    "supplier": "فولاد روهینا جنوب",
+    "producer": "فولاد روهینا جنوب",
+    "product": "میلگرد آلیاژ CK45",
+    "symbol": "FROJ-ARCK45B-00",
+    "date": "1405/09/14",
+    "base_price": "1364000",
+    "final_price": "1364000",
+    "diff_percent": 0.0,
+    "volume": "600",
+    "demand": "200",
+    "traded_volume": "200",
+    "settlement": "نقدی / اعتباری",
+    "broker": "حافظ",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-05 13:35:10",
+    "matched_targets": [
+      "میلگرد - روهینا"
+    ]
+  },
+  {
+    "supplier": "فولاد روهینا جنوب",
+    "producer": "فولاد روهینا جنوب",
+    "product": "میلگرد آلیاژ CK15",
+    "symbol": "FROJ-ARCK15B-00",
+    "date": "1405/09/14",
+    "base_price": "1265000",
+    "final_price": "1265000",
+    "diff_percent": 0.0,
+    "volume": "400",
+    "demand": "100",
+    "traded_volume": "100",
+    "settlement": "نقدی / اعتباری",
+    "broker": "حافظ",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-05 13:35:10",
+    "matched_targets": [
+      "میلگرد - روهینا"
+    ]
+  },
+  {
+    "supplier": "صنایع آهن و فولاد سرمد ابرکوه",
+    "producer": "صنایع آهن و فولاد سرمد ابرکوه",
+    "product": "میلگرد کلاف 8-SAE1008",
+    "symbol": "SSC-LRENN52A1A-00",
+    "date": "1405/09/14",
+    "base_price": "1268008",
+    "final_price": "1268008",
+    "diff_percent": 0.0,
+    "volume": "1000",
+    "demand": "625",
+    "traded_volume": "625",
+    "settlement": "نقدی / اعتباری",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-05 13:35:10",
+    "matched_targets": [
+      "میلگرد - سرمد"
+    ]
+  },
+  {
+    "supplier": "صنایع آهن و فولاد سرمد ابرکوه",
+    "producer": "صنایع آهن و فولاد سرمد ابرکوه",
+    "product": "میلگردA1-10",
+    "symbol": "SSC-LRNENA1A-00",
+    "date": "1405/09/14",
+    "base_price": "1268008",
+    "final_price": "1268008",
+    "diff_percent": 0.0,
+    "volume": "275",
+    "demand": "200",
+    "traded_volume": "200",
+    "settlement": "نقدی / اعتباری",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-05 13:35:10",
+    "matched_targets": [
+      "میلگرد - سرمد"
     ]
   },
   {
