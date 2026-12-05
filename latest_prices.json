@@ -1,49 +1,5 @@
 [
   {
-    "supplier": "شرکت فولاد زرند ایرانیان",
-    "producer": "شرکت فولاد زرند ایرانیان",
-    "product": "شمش بلوم (150*150) RST34-2",
-    "symbol": "FZI-BSO494X-00",
-    "date": "1405/09/14",
-    "base_price": "1065000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "375",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت فولاد زرند ایرانیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:17",
-    "matched_targets": [
-      "شمش - زرند"
-    ]
-  },
-  {
-    "supplier": "فولاد سیرجان ایرانیان",
-    "producer": "فولاد سیرجان ایرانیان",
-    "product": "شمش بلوم (150*150) RST34-2",
-    "symbol": "SIS-BSO494X-00",
-    "date": "1405/09/14",
-    "base_price": "1040000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "625",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد سیرجان ایرانیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:17",
-    "matched_targets": [
-      "شمش - زرند"
-    ]
-  },
-  {
     "supplier": "فولاد روهینا جنوب",
     "producer": "فولاد روهینا جنوب",
     "product": "میلگرد آلیاژ CK45",
@@ -60,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:17",
+    "final_checked_at": "2026-12-05 15:08:59",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -82,97 +38,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:17",
+    "final_checked_at": "2026-12-05 15:08:59",
     "matched_targets": [
       "میلگرد - روهینا"
-    ]
-  },
-  {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "میلگرد آلیاژ 70CR2",
-    "symbol": "PSC-AR70CR2B-00",
-    "date": "1405/09/14",
-    "base_price": "1460745",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "5000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:17",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "شمش بلوم آلیاژ 55Cr3",
-    "symbol": "PSC-BSO78OO-00",
-    "date": "1405/09/14",
-    "base_price": "1450600",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:17",
-    "matched_targets": [
-      "شمش - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "میلگرد کلاف 5.5-3sp",
-    "symbol": "PSC-SW5532-00",
-    "date": "1405/09/14",
-    "base_price": "1190000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:22",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "میلگرد کلاف 5.5-RST34_2",
-    "symbol": "PSC-SW5549-00",
-    "date": "1405/09/14",
-    "base_price": "1250000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:22",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
     ]
   },
   {
@@ -192,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:22",
+    "final_checked_at": "2026-12-05 15:09:03",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -214,75 +82,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:22",
+    "final_checked_at": "2026-12-05 15:09:03",
     "matched_targets": [
       "میلگرد - سرمد"
-    ]
-  },
-  {
-    "supplier": "مجتمع ذوب آهن و نورد کرمان",
-    "producer": "مجتمع ذوب آهن و نورد کرمان",
-    "product": "میلگرد کلاف 5.5-3sp",
-    "symbol": "KSRC-SW5532-00",
-    "date": "1405/09/14",
-    "base_price": "1200000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع ذوب آهن و نورد کرمان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:22",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "مجتمع ذوب آهن و نورد کرمان",
-    "producer": "مجتمع ذوب آهن و نورد کرمان",
-    "product": "میلگرد کلاف 6.5-3sp",
-    "symbol": "KSRC-SW6532-00",
-    "date": "1405/09/14",
-    "base_price": "1200000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع ذوب آهن و نورد کرمان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:22",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "مجتمع ذوب آهن و نورد کرمان",
-    "producer": "مجتمع ذوب آهن و نورد کرمان",
-    "product": "میلگرد کلاف A1-8",
-    "symbol": "KSRC-LRENNA1A-00",
-    "date": "1405/09/14",
-    "base_price": "1200000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع ذوب آهن و نورد کرمان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 14:53:22",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
     ]
   },
   {
@@ -302,7 +104,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:08",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -346,7 +148,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:08",
     "matched_targets": [
       "تختال - فولاد خوزستان"
     ]
@@ -368,7 +170,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:08",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
     ]
@@ -390,7 +192,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:08",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -412,7 +214,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:09",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -434,7 +236,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:09",
     "matched_targets": [
       "شمش - فولاد خوزستان"
     ]
@@ -456,7 +258,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:09",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -478,7 +280,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:27",
+    "final_checked_at": "2026-12-05 15:09:09",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -500,7 +302,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:31",
+    "final_checked_at": "2026-12-05 15:09:13",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -522,7 +324,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 14:53:31",
+    "final_checked_at": "2026-12-05 15:09:13",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -544,9 +346,207 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-05 14:53:31",
+    "final_checked_at": "2026-12-05 15:09:13",
     "matched_targets": [
       "شمش - ارفع"
+    ]
+  },
+  {
+    "supplier": "شرکت فولاد زرند ایرانیان",
+    "producer": "شرکت فولاد زرند ایرانیان",
+    "product": "شمش بلوم (150*150) RST34-2",
+    "symbol": "FZI-BSO494X-00",
+    "date": "1405/09/14",
+    "base_price": "1065000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "375",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:17",
+    "matched_targets": [
+      "شمش - زرند"
+    ]
+  },
+  {
+    "supplier": "فولاد سیرجان ایرانیان",
+    "producer": "فولاد سیرجان ایرانیان",
+    "product": "شمش بلوم (150*150) RST34-2",
+    "symbol": "SIS-BSO494X-00",
+    "date": "1405/09/14",
+    "base_price": "1040000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "625",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:17",
+    "matched_targets": [
+      "شمش - زرند"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "میلگرد آلیاژ 70CR2",
+    "symbol": "PSC-AR70CR2B-00",
+    "date": "1405/09/14",
+    "base_price": "1460745",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "5000",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:17",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "شمش بلوم آلیاژ 55Cr3",
+    "symbol": "PSC-BSO78OO-00",
+    "date": "1405/09/14",
+    "base_price": "1450600",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:17",
+    "matched_targets": [
+      "شمش - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "میلگرد کلاف 5.5-3sp",
+    "symbol": "PSC-SW5532-00",
+    "date": "1405/09/14",
+    "base_price": "1190000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "1000",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:17",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "میلگرد کلاف 5.5-RST34_2",
+    "symbol": "PSC-SW5549-00",
+    "date": "1405/09/14",
+    "base_price": "1250000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "1000",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:17",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "مجتمع ذوب آهن و نورد کرمان",
+    "producer": "مجتمع ذوب آهن و نورد کرمان",
+    "product": "میلگرد کلاف 5.5-3sp",
+    "symbol": "KSRC-SW5532-00",
+    "date": "1405/09/14",
+    "base_price": "1200000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "350",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "بانک سامان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:21",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "مجتمع ذوب آهن و نورد کرمان",
+    "producer": "مجتمع ذوب آهن و نورد کرمان",
+    "product": "میلگرد کلاف 6.5-3sp",
+    "symbol": "KSRC-SW6532-00",
+    "date": "1405/09/14",
+    "base_price": "1200000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "300",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "بانک سامان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:21",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "مجتمع ذوب آهن و نورد کرمان",
+    "producer": "مجتمع ذوب آهن و نورد کرمان",
+    "product": "میلگرد کلاف A1-8",
+    "symbol": "KSRC-LRENNA1A-00",
+    "date": "1405/09/14",
+    "base_price": "1200000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "بانک سامان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-05 15:09:25",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
     ]
   },
   {
