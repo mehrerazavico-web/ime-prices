@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:34:56",
+    "final_checked_at": "2026-12-05 13:50:39",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:34:56",
+    "final_checked_at": "2026-12-05 13:50:39",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -60,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:34:56",
+    "final_checked_at": "2026-12-05 13:50:39",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -82,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:34:56",
+    "final_checked_at": "2026-12-05 13:50:39",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -104,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:34:56",
+    "final_checked_at": "2026-12-05 13:50:39",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -126,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:34:56",
+    "final_checked_at": "2026-12-05 13:50:39",
     "matched_targets": [
       "شمش - ذوب آهن اصفهان"
     ]
@@ -148,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
+    "final_checked_at": "2026-12-05 13:50:43",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -170,31 +170,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
+    "final_checked_at": "2026-12-05 13:50:43",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "آهن و فولاد ارفع",
-    "producer": "آهن و فولاد ارفع",
-    "product": "شمش بلوم (150*150)B500B",
-    "symbol": "AISC-BSO824X-00",
-    "date": "1405/09/14",
-    "base_price": "1000000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1125",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "آهن و فولاد ارفع",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
-    "matched_targets": [
-      "شمش - ارفع"
     ]
   },
   {
@@ -214,7 +192,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
+    "final_checked_at": "2026-12-05 13:50:43",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -236,7 +214,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
+    "final_checked_at": "2026-12-05 13:50:43",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -258,7 +236,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
+    "final_checked_at": "2026-12-05 13:50:43",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -280,7 +258,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
+    "final_checked_at": "2026-12-05 13:50:43",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -302,7 +280,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-05 13:35:00",
+    "final_checked_at": "2026-12-05 13:50:43",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -324,7 +302,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:06",
+    "final_checked_at": "2026-12-05 13:50:48",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -368,7 +346,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:06",
+    "final_checked_at": "2026-12-05 13:50:48",
     "matched_targets": [
       "تختال - فولاد خوزستان"
     ]
@@ -390,7 +368,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:06",
+    "final_checked_at": "2026-12-05 13:50:48",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
     ]
@@ -412,7 +390,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:06",
+    "final_checked_at": "2026-12-05 13:50:48",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -434,7 +412,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:06",
+    "final_checked_at": "2026-12-05 13:50:48",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -456,7 +434,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:06",
+    "final_checked_at": "2026-12-05 13:50:48",
     "matched_targets": [
       "شمش - فولاد خوزستان"
     ]
@@ -478,7 +456,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:10",
+    "final_checked_at": "2026-12-05 13:50:52",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -500,7 +478,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:10",
+    "final_checked_at": "2026-12-05 13:50:52",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -522,7 +500,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:10",
+    "final_checked_at": "2026-12-05 13:50:52",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -544,9 +522,31 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-05 13:35:10",
+    "final_checked_at": "2026-12-05 13:50:52",
     "matched_targets": [
       "میلگرد - سرمد"
+    ]
+  },
+  {
+    "supplier": "آهن و فولاد ارفع",
+    "producer": "آهن و فولاد ارفع",
+    "product": "شمش بلوم (150*150)B500B",
+    "symbol": "AISC-BSO824X-00",
+    "date": "1405/09/14",
+    "base_price": "1000000",
+    "final_price": "1002415",
+    "diff_percent": 0.24,
+    "volume": "4500",
+    "demand": "4950",
+    "traded_volume": "4500",
+    "settlement": "نقدی",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-05 13:50:52",
+    "matched_targets": [
+      "شمش - ارفع"
     ]
   },
   {
