@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:14",
+    "final_checked_at": "2026-12-06 15:28:24",
     "matched_targets": [
       "گندله - چادرملو"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:14",
+    "final_checked_at": "2026-12-06 15:28:24",
     "matched_targets": [
       "کنسانتره - چادرملو"
     ]
@@ -60,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:14",
+    "final_checked_at": "2026-12-06 15:28:24",
     "matched_targets": [
       "کنسانتره - چادرملو"
     ]
@@ -82,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:18",
+    "final_checked_at": "2026-12-06 15:28:29",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -104,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:18",
+    "final_checked_at": "2026-12-06 15:28:29",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -126,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:18",
+    "final_checked_at": "2026-12-06 15:28:29",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -148,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:18",
+    "final_checked_at": "2026-12-06 15:28:29",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -170,7 +170,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:18",
+    "final_checked_at": "2026-12-06 15:28:29",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -192,31 +192,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:18",
+    "final_checked_at": "2026-12-06 15:28:29",
     "matched_targets": [
       "گندله - گل گهر"
-    ]
-  },
-  {
-    "supplier": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
-    "producer": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
-    "product": "آهن اسفنجی",
-    "symbol": "IMID-DRI-616",
-    "date": "1405/09/15",
-    "base_price": "456163",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "11000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:22",
-    "matched_targets": [
-      "آهن اسفنجی - سازمان توسعه و نوسازی معادن و صنایع معدنی ایران"
     ]
   },
   {
@@ -236,7 +214,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-06 15:12:22",
+    "final_checked_at": "2026-12-06 15:28:33",
     "matched_targets": [
       "آهن اسفنجی - فولاد بافق"
     ]
@@ -280,7 +258,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:36",
+    "final_checked_at": "2026-12-06 15:28:46",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -302,7 +280,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:36",
+    "final_checked_at": "2026-12-06 15:28:46",
     "matched_targets": [
       "گندله - اپال"
     ]
@@ -324,7 +302,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:36",
+    "final_checked_at": "2026-12-06 15:28:46",
     "matched_targets": [
       "کنسانتره - چادرملو"
     ]
@@ -346,7 +324,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:36",
+    "final_checked_at": "2026-12-06 15:28:46",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -368,7 +346,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:36",
+    "final_checked_at": "2026-12-06 15:28:46",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -390,7 +368,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:36",
+    "final_checked_at": "2026-12-06 15:28:46",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -412,7 +390,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:40",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -434,7 +412,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:40",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "کنسانتره - شرق کاوه"
     ]
@@ -456,7 +434,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:40",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "گندله - اپال"
     ]
@@ -478,7 +456,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:40",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "کنسانتره - صبانور"
     ]
@@ -500,7 +478,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:40",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "گندله - سنگان خراسان"
     ]
@@ -522,7 +500,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "گندله - چادرملو"
     ]
@@ -544,7 +522,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -566,7 +544,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -588,7 +566,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:50",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -610,7 +588,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:54",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -632,7 +610,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:54",
     "matched_targets": [
       "گندله - زرند"
     ]
@@ -654,7 +632,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:54",
     "matched_targets": [
       "گندله - اپال"
     ]
@@ -676,7 +654,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:54",
     "matched_targets": [
       "گندله - زرند"
     ]
@@ -698,7 +676,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:54",
     "matched_targets": [
       "گندله - صبانور"
     ]
@@ -720,9 +698,317 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-06 15:12:44",
+    "final_checked_at": "2026-12-06 15:28:54",
     "matched_targets": [
       "گندله - سنگان خراسان"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گهر زمین (سنگ آهن گهر زمین)",
+    "producer": "معدنی و صنعتی گهر زمین (سنگ آهن گهر زمین)",
+    "product": "گندله سنگ آهن",
+    "symbol": "GHZ-PELL-00",
+    "date": "1405/09/15",
+    "base_price": "243612",
+    "final_price": "243612",
+    "diff_percent": 0.0,
+    "volume": "10000",
+    "demand": "10000",
+    "traded_volume": "10000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-06 15:28:50",
+    "matched_targets": [
+      "گندله - گهر زمین"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/09/15",
+    "base_price": "243612",
+    "final_price": "243612",
+    "diff_percent": 0.0,
+    "volume": "12000",
+    "demand": "12000",
+    "traded_volume": "12000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-06 15:28:50",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "صنعتی و معدنی اپال پارسیان سنگان",
+    "producer": "صنعتی و معدنی اپال پارسیان سنگان",
+    "product": "گندله سنگ آهن",
+    "symbol": "SMO-PELL-00",
+    "date": "1405/09/15",
+    "base_price": "231285",
+    "final_price": "231285",
+    "diff_percent": 0.0,
+    "volume": "5000",
+    "demand": "5000",
+    "traded_volume": "5000",
+    "settlement": "نقدی",
+    "broker": "باهنر",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-06 15:28:54",
+    "matched_targets": [
+      "گندله - اپال"
+    ]
+  },
+  {
+    "supplier": "صنعتی و معدنی اپال پارسیان سنگان",
+    "producer": "صنعتی و معدنی اپال پارسیان سنگان",
+    "product": "گندله سنگ آهن",
+    "symbol": "SMO-PELL-00",
+    "date": "1405/09/15",
+    "base_price": "231285",
+    "final_price": "231285",
+    "diff_percent": 0.0,
+    "volume": "3000",
+    "demand": "3000",
+    "traded_volume": "3000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "باهنر",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-06 15:28:54",
+    "matched_targets": [
+      "گندله - اپال"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "کنسانتره سنگ آهن",
+    "symbol": "CHMI-OAIOC-00",
+    "date": "1405/09/15",
+    "base_price": "149951",
+    "final_price": "150199",
+    "diff_percent": 0.17,
+    "volume": "30000",
+    "demand": "60000",
+    "traded_volume": "30000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:28:58",
+    "matched_targets": [
+      "کنسانتره - چادرملو"
+    ]
+  },
+  {
+    "supplier": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
+    "producer": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
+    "product": "آهن اسفنجی",
+    "symbol": "IMID-DRI-616",
+    "date": "1405/09/15",
+    "base_price": "456163",
+    "final_price": "555862",
+    "diff_percent": 21.86,
+    "volume": "11000",
+    "demand": "15800",
+    "traded_volume": "11000",
+    "settlement": "نقدی",
+    "broker": "بانک ملت",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:28:58",
+    "matched_targets": [
+      "آهن اسفنجی - سازمان توسعه و نوسازی معادن و صنایع معدنی ایران"
+    ]
+  },
+  {
+    "supplier": "مجتمع معدنی و صنعت آهن و فولاد بافق",
+    "producer": "مجتمع معدنی و صنعت آهن و فولاد بافق",
+    "product": "آهن اسفنجی",
+    "symbol": "BMIS-DRI-00",
+    "date": "1405/09/15",
+    "base_price": "435666",
+    "final_price": "613788",
+    "diff_percent": 40.88,
+    "volume": "7000",
+    "demand": "9800",
+    "traded_volume": "7000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "فارابی",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:28:58",
+    "matched_targets": [
+      "آهن اسفنجی - فولاد بافق"
+    ]
+  },
+  {
+    "supplier": "آهن و فولاد غدیر ایرانیان",
+    "producer": "آهن و فولاد غدیر ایرانیان",
+    "product": "آهن اسفنجی",
+    "symbol": "GHIR-DRI-00",
+    "date": "1405/09/15",
+    "base_price": "448756",
+    "final_price": "615806",
+    "diff_percent": 37.23,
+    "volume": "7000",
+    "demand": "9550",
+    "traded_volume": "7000",
+    "settlement": "نقدی",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:29:02",
+    "matched_targets": [
+      "آهن اسفنجی - غدیر ایرانیان"
+    ]
+  },
+  {
+    "supplier": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
+    "producer": "سازمان توسعه و نوسازی معادن و صنایع معدنی ایران",
+    "product": "آهن اسفنجی",
+    "symbol": "IMID-DRI-271",
+    "date": "1405/09/15",
+    "base_price": "453599",
+    "final_price": "589034",
+    "diff_percent": 29.86,
+    "volume": "14000",
+    "demand": "18250",
+    "traded_volume": "14000",
+    "settlement": "نقدی",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:29:02",
+    "matched_targets": [
+      "آهن اسفنجی - سازمان توسعه و نوسازی معادن و صنایع معدنی ایران"
+    ]
+  },
+  {
+    "supplier": "توسعه آهن و فولاد گل گهر",
+    "producer": "توسعه آهن و فولاد گل گهر",
+    "product": "آهن اسفنجی",
+    "symbol": "GISD-DRI-00",
+    "date": "1405/09/15",
+    "base_price": "453706",
+    "final_price": "672986",
+    "diff_percent": 48.33,
+    "volume": "5000",
+    "demand": "9100",
+    "traded_volume": "5000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "ارگ هومن",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:29:07",
+    "matched_targets": [
+      "آهن اسفنجی - گل گهر"
+    ]
+  },
+  {
+    "supplier": "جهان فولاد سیرجان",
+    "producer": "جهان فولاد سیرجان",
+    "product": "آهن اسفنجی",
+    "symbol": "SJS-DRI-00",
+    "date": "1405/09/15",
+    "base_price": "449230",
+    "final_price": "604058",
+    "diff_percent": 34.47,
+    "volume": "10000",
+    "demand": "15050",
+    "traded_volume": "10000",
+    "settlement": "نقدی",
+    "broker": "ارگ هومن",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:29:07",
+    "matched_targets": [
+      "آهن اسفنجی - جهان فولاد سیرجان"
+    ]
+  },
+  {
+    "supplier": "جهان فولاد سیرجان",
+    "producer": "جهان فولاد سیرجان",
+    "product": "آهن اسفنجی",
+    "symbol": "SJS-DRI-00",
+    "date": "1405/09/15",
+    "base_price": "449230",
+    "final_price": "655772",
+    "diff_percent": 45.98,
+    "volume": "15000",
+    "demand": "23950",
+    "traded_volume": "15000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "ارگ هومن",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:29:07",
+    "matched_targets": [
+      "آهن اسفنجی - جهان فولاد سیرجان"
+    ]
+  },
+  {
+    "supplier": "احیاء استیل فولاد بافت",
+    "producer": "احیاء استیل فولاد بافت",
+    "product": "آهن اسفنجی",
+    "symbol": "BSC-DRI-00",
+    "date": "1405/09/15",
+    "base_price": "448427",
+    "final_price": "636605",
+    "diff_percent": 41.96,
+    "volume": "9000",
+    "demand": "13150",
+    "traded_volume": "9000",
+    "settlement": "نقدی",
+    "broker": "لقمان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:29:07",
+    "matched_targets": [
+      "آهن اسفنجی - بافت"
+    ]
+  },
+  {
+    "supplier": "احیاء استیل فولاد بافت",
+    "producer": "احیاء استیل فولاد بافت",
+    "product": "آهن اسفنجی",
+    "symbol": "BSC-DRI-00",
+    "date": "1405/09/15",
+    "base_price": "448427",
+    "final_price": "653153",
+    "diff_percent": 45.65,
+    "volume": "3750",
+    "demand": "6700",
+    "traded_volume": "3750",
+    "settlement": "نقدی / اعتباری",
+    "broker": "لقمان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-06 15:29:07",
+    "matched_targets": [
+      "آهن اسفنجی - بافت"
     ]
   },
   {
