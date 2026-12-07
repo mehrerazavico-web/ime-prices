@@ -1,6 +1,6 @@
 {
-  "updated_at": "1405/09/16 - 07:21",
-  "updated_at_utc": "2026-12-07T03:51:24Z",
+  "updated_at": "1405/09/16 - 13:21",
+  "updated_at_utc": "2026-12-07T09:51:41Z",
   "bot_version": "codal-benchmarks-v1.2",
   "calendar_weeks": {
     "week_rule": "هفته تقویمی شمسی (شنبه تا جمعه) · منحصراً معاملات قطعی انجام‌شده (بدون عدم معامله و بدون قیمت پایه)",
@@ -76,24 +76,24 @@
   "category_weekly_averages": [
     {
       "category": "گندله",
-      "current_week_avg_rial": 237381,
-      "current_week_volume_tons": 310000,
-      "current_week_trades_count": 25,
+      "current_week_avg_rial": 237344,
+      "current_week_volume_tons": 317000,
+      "current_week_trades_count": 27,
       "current_week_range": "1405/09/14 تا 1405/09/20",
       "prev_week_avg_rial": 216595,
       "prev_week_volume_tons": 429000,
       "prev_week_trades_count": 36,
       "prev_week_range": "1405/09/07 تا 1405/09/13",
       "two_weeks_ago_avg_rial": 212828,
-      "weekly_change_percent": 9.6,
+      "weekly_change_percent": 9.58,
       "prev_week_change_percent": 1.77,
-      "total_traded_volume_tons": 310000,
-      "trades_count": 25,
+      "total_traded_volume_tons": 317000,
+      "trades_count": 27,
       "ratio_basis_week": "current_week",
       "fakhuz_codal_ratio_percent": 28.35,
       "prev_week_fakhuz_ratio_percent": 25.87,
       "codal_ratio_percent": 28.35,
-      "ime_billet_ratio_percent": 23.32
+      "ime_billet_ratio_percent": 23.31
     },
     {
       "category": "کنسانتره",
@@ -1616,8 +1616,8 @@
       "category": "گندله",
       "ime_symbol": "CHMI-PELL-00",
       "current_week_avg_rial": 225233,
-      "current_week_volume_tons": 17000,
-      "current_week_trades_count": 2,
+      "current_week_volume_tons": 20000,
+      "current_week_trades_count": 3,
       "prev_week_avg_rial": 206154,
       "prev_week_volume_tons": 30000,
       "prev_week_trades_count": 1,
@@ -1625,10 +1625,10 @@
       "prev_week_range": "1405/09/07 تا 1405/09/13",
       "weekly_change_percent": 9.25,
       "fakhuz_codal_ratio_percent": 26.9,
-      "total_traded_volume_tons": 17000,
-      "trades_count": 2,
+      "total_traded_volume_tons": 20000,
+      "trades_count": 3,
       "latest_price_rial": 225233,
-      "latest_date": "1405/09/15"
+      "latest_date": "1405/09/16"
     },
     "کچاد (شمش)": {
       "supplier": "شرکت معدنی وصنعتی چادرملو",
@@ -1679,8 +1679,8 @@
       "category": "گندله",
       "ime_symbol": "CHMI-PELL-00",
       "current_week_avg_rial": 225233,
-      "current_week_volume_tons": 17000,
-      "current_week_trades_count": 2,
+      "current_week_volume_tons": 20000,
+      "current_week_trades_count": 3,
       "prev_week_avg_rial": 206154,
       "prev_week_volume_tons": 30000,
       "prev_week_trades_count": 1,
@@ -1688,10 +1688,10 @@
       "prev_week_range": "1405/09/07 تا 1405/09/13",
       "weekly_change_percent": 9.25,
       "fakhuz_codal_ratio_percent": 26.9,
-      "total_traded_volume_tons": 17000,
-      "trades_count": 2,
+      "total_traded_volume_tons": 20000,
+      "trades_count": 3,
       "latest_price_rial": 225233,
-      "latest_date": "1405/09/15"
+      "latest_date": "1405/09/16"
     },
     "فاروند": {
       "supplier": "فولاد کاوه اروند",
@@ -1784,8 +1784,8 @@
       "category": "گندله",
       "ime_symbol": "GOLG-PELL-00",
       "current_week_avg_rial": 243612,
-      "current_week_volume_tons": 89000,
-      "current_week_trades_count": 5,
+      "current_week_volume_tons": 93000,
+      "current_week_trades_count": 6,
       "prev_week_avg_rial": 222739,
       "prev_week_volume_tons": 154000,
       "prev_week_trades_count": 12,
@@ -1793,10 +1793,10 @@
       "prev_week_range": "1405/09/07 تا 1405/09/13",
       "weekly_change_percent": 9.37,
       "fakhuz_codal_ratio_percent": 29.1,
-      "total_traded_volume_tons": 89000,
-      "trades_count": 5,
+      "total_traded_volume_tons": 93000,
+      "trades_count": 6,
       "latest_price_rial": 243612,
-      "latest_date": "1405/09/15"
+      "latest_date": "1405/09/16"
     },
     "کگهر (آهن اسفنجی)": {
       "supplier": "توسعه آهن و فولاد گل گهر",
@@ -1847,8 +1847,8 @@
       "category": "گندله",
       "ime_symbol": "GOLG-PELL-00",
       "current_week_avg_rial": 243612,
-      "current_week_volume_tons": 89000,
-      "current_week_trades_count": 5,
+      "current_week_volume_tons": 93000,
+      "current_week_trades_count": 6,
       "prev_week_avg_rial": 222739,
       "prev_week_volume_tons": 154000,
       "prev_week_trades_count": 12,
@@ -1856,10 +1856,10 @@
       "prev_week_range": "1405/09/07 تا 1405/09/13",
       "weekly_change_percent": 9.37,
       "fakhuz_codal_ratio_percent": 29.1,
-      "total_traded_volume_tons": 89000,
-      "trades_count": 5,
+      "total_traded_volume_tons": 93000,
+      "trades_count": 6,
       "latest_price_rial": 243612,
-      "latest_date": "1405/09/15"
+      "latest_date": "1405/09/16"
     },
     "کگوهر": {
       "supplier": "معدنی و صنعتی گهر زمین (سنگ آهن گهر زمین)",
@@ -2960,8 +2960,8 @@
       "category": "گندله",
       "ime_symbol": "CHMI-PELL-00",
       "current_week_avg_rial": 225233,
-      "current_week_volume_tons": 17000,
-      "current_week_trades_count": 2,
+      "current_week_volume_tons": 20000,
+      "current_week_trades_count": 3,
       "prev_week_avg_rial": 206154,
       "prev_week_volume_tons": 30000,
       "prev_week_trades_count": 1,
@@ -2969,10 +2969,10 @@
       "prev_week_range": "1405/09/07 تا 1405/09/13",
       "weekly_change_percent": 9.25,
       "fakhuz_codal_ratio_percent": 26.9,
-      "total_traded_volume_tons": 17000,
-      "trades_count": 2,
+      "total_traded_volume_tons": 20000,
+      "trades_count": 3,
       "latest_price_rial": 225233,
-      "latest_date": "1405/09/15"
+      "latest_date": "1405/09/16"
     },
     "EHS-OAIOC-00": {
       "supplier": "معادن سنگ آهن احیای سپاهان",
@@ -4409,8 +4409,8 @@
       "category": "گندله",
       "ime_symbol": "GOLG-PELL-00",
       "current_week_avg_rial": 243612,
-      "current_week_volume_tons": 89000,
-      "current_week_trades_count": 5,
+      "current_week_volume_tons": 93000,
+      "current_week_trades_count": 6,
       "prev_week_avg_rial": 222739,
       "prev_week_volume_tons": 154000,
       "prev_week_trades_count": 12,
@@ -4418,10 +4418,10 @@
       "prev_week_range": "1405/09/07 تا 1405/09/13",
       "weekly_change_percent": 9.37,
       "fakhuz_codal_ratio_percent": 29.1,
-      "total_traded_volume_tons": 89000,
-      "trades_count": 5,
+      "total_traded_volume_tons": 93000,
+      "trades_count": 6,
       "latest_price_rial": 243612,
-      "latest_date": "1405/09/15"
+      "latest_date": "1405/09/16"
     },
     "HSSC-LRENNA2B-00": {
       "supplier": "ذوب آهن و تولید میلگرد سیرجان حدید جنوب",
