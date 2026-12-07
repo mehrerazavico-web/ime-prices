@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:40",
+    "final_checked_at": "2026-12-07 15:11:30",
     "matched_targets": [
       "شمش - چادرملو"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:44",
+    "final_checked_at": "2026-12-07 15:11:34",
     "matched_targets": [
       "شمش - فولاد خوزستان"
     ]
@@ -60,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:44",
+    "final_checked_at": "2026-12-07 15:11:34",
     "matched_targets": [
       "شمش - کاوه جنوب"
     ]
@@ -82,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:44",
+    "final_checked_at": "2026-12-07 15:11:34",
     "matched_targets": [
       "شمش - کاوه جنوب"
     ]
@@ -104,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:44",
+    "final_checked_at": "2026-12-07 15:11:34",
     "matched_targets": [
       "شمش - نی ریز"
     ]
@@ -126,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:52",
+    "final_checked_at": "2026-12-07 15:11:42",
     "matched_targets": [
       "شمش - ذوب آهن اصفهان"
     ]
@@ -148,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:52",
+    "final_checked_at": "2026-12-07 15:11:42",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -170,7 +170,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:52",
+    "final_checked_at": "2026-12-07 15:11:42",
     "matched_targets": [
       "شمش - زرند"
     ]
@@ -192,7 +192,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:52",
+    "final_checked_at": "2026-12-07 15:11:42",
     "matched_targets": [
       "شمش - جهان فولاد سیرجان"
     ]
@@ -214,7 +214,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:52",
+    "final_checked_at": "2026-12-07 15:11:42",
     "matched_targets": [
       "شمش - جهان فولاد سیرجان"
     ]
@@ -236,7 +236,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-07 14:55:52",
+    "final_checked_at": "2026-12-07 15:11:42",
     "matched_targets": [
       "شمش - ارفع"
     ]
@@ -258,7 +258,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-07 14:56:09",
+    "final_checked_at": "2026-12-07 15:11:59",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -368,9 +368,53 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-07 14:56:09",
+    "final_checked_at": "2026-12-07 15:11:59",
     "matched_targets": [
       "کنسانتره - شرق کاوه"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "گندله سنگ آهن",
+    "symbol": "CHMI-PELL-00",
+    "date": "1405/09/16",
+    "base_price": "225233",
+    "final_price": "225233",
+    "diff_percent": 0.0,
+    "volume": "13000",
+    "demand": "13000",
+    "traded_volume": "13000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-07 15:11:59",
+    "matched_targets": [
+      "گندله - چادرملو"
+    ]
+  },
+  {
+    "supplier": "توسعه معدنی و صنعتی صبانور",
+    "producer": "توسعه معدنی و صنعتی صبانور",
+    "product": "گندله سنگ آهن",
+    "symbol": "SND-PELL-00",
+    "date": "1405/09/16",
+    "base_price": "231285",
+    "final_price": "231285",
+    "diff_percent": 0.0,
+    "volume": "3000",
+    "demand": "3000",
+    "traded_volume": "3000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-07 15:11:59",
+    "matched_targets": [
+      "گندله - صبانور"
     ]
   },
   {
