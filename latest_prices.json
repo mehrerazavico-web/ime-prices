@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:23:58",
+    "final_checked_at": "2026-12-12 11:39:28",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:23:58",
+    "final_checked_at": "2026-12-12 11:39:28",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -60,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:24:02",
+    "final_checked_at": "2026-12-12 11:39:32",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -82,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:24:02",
+    "final_checked_at": "2026-12-12 11:39:32",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -104,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:24:02",
+    "final_checked_at": "2026-12-12 11:39:32",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -126,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:24:02",
+    "final_checked_at": "2026-12-12 11:39:32",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -148,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:24:02",
+    "final_checked_at": "2026-12-12 11:39:32",
     "matched_targets": [
       "شمش - ارفع"
     ]
@@ -170,9 +170,31 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 11:24:02",
+    "final_checked_at": "2026-12-12 11:39:32",
     "matched_targets": [
       "شمش - فولاد خوزستان"
+    ]
+  },
+  {
+    "supplier": "مجتمع فولاد خراسان",
+    "producer": "مجتمع فولاد خراسان",
+    "product": "میلگرد 14تا20-A3",
+    "symbol": "KSO-MREEEEA3B-00",
+    "date": "1405/09/21",
+    "base_price": "1082000",
+    "final_price": "1082000",
+    "diff_percent": 0.0,
+    "volume": "25",
+    "demand": "25",
+    "traded_volume": "25",
+    "settlement": "نقدی",
+    "broker": "فیروزه آسیا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-12 11:39:37",
+    "matched_targets": [
+      "میلگرد - فولاد خراسان"
     ]
   },
   {
