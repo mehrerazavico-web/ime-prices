@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-13 02:04:37",
+    "final_checked_at": "2026-12-13 02:20:23",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-13 02:04:37",
+    "final_checked_at": "2026-12-13 02:20:23",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -346,7 +346,7 @@
     "hall": "تالار فرعی",
     "status": "بدون معامله",
     "trade_status": "بدون معامله",
-    "final_checked_at": "2026-12-12 20:33:41",
+    "final_checked_at": "2026-12-13 02:20:32",
     "matched_targets": [
       "شمش - زرند"
     ]
