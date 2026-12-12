@@ -1,6 +1,6 @@
 {
-  "updated_at": "1405/09/21 - 19:27",
-  "updated_at_utc": "2026-12-12T15:57:08Z",
+  "updated_at": "1405/09/22 - 01:27",
+  "updated_at_utc": "2026-12-12T21:57:18Z",
   "bot_version": "codal-benchmarks-v1.2",
   "calendar_weeks": {
     "week_rule": "هفته تقویمی شمسی (شنبه تا جمعه) · منحصراً معاملات قطعی انجام‌شده (بدون عدم معامله و بدون قیمت پایه)",
@@ -57,7 +57,7 @@
     "ime_weekly_billet_avg_rial": 950000,
     "ime_prev_week_billet_avg_rial": 940522,
     "source_url": "https://codal.ir/Reports/Decision.aspx?LetterSerial=xsVtlKeC5HdSgpNGYovDSw%3d%3d&rt=0&let=58&ct=0&ft=-1",
-    "source_type": "codal_cache",
+    "source_type": "codal_live",
     "formula_benchmarks": {
       "concentrate_coeff_percent": 16.7,
       "concentrate_theoretical_rial": 139822,
