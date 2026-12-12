@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 20:17:46",
+    "final_checked_at": "2026-12-12 20:33:32",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-12 20:17:46",
+    "final_checked_at": "2026-12-12 20:33:32",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -327,6 +327,28 @@
     "final_checked_at": "2026-12-12 20:18:03",
     "matched_targets": [
       "شمش - فولاد خوزستان"
+    ]
+  },
+  {
+    "supplier": "فروسیلیس غرب پارس",
+    "producer": "فروسیلیس غرب پارس",
+    "product": "شمش منیزیم",
+    "symbol": "FGP-MGB-00",
+    "date": "1405/09/21",
+    "base_price": "9200000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "4",
+    "demand": "1",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار فرعی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-12 20:33:41",
+    "matched_targets": [
+      "شمش - زرند"
     ]
   },
   {
