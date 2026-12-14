@@ -1,49 +1,5 @@
 [
   {
-    "supplier": "شرکت معدنی وصنعتی چادرملو",
-    "producer": "شرکت معدنی وصنعتی چادرملو",
-    "product": "شمش بلوم (150*150)5SP",
-    "symbol": "CHMI-BSG194X-00",
-    "date": "1405/09/23",
-    "base_price": "833108",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "15325",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت معدنی وصنعتی چادرملو",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:14",
-    "matched_targets": [
-      "شمش - چادرملو"
-    ]
-  },
-  {
-    "supplier": "مجتمع ذوب آهن اطلس تجارت سهند",
-    "producer": "مجتمع ذوب آهن اطلس تجارت سهند",
-    "product": "شمش بلوم (125*125)5SP",
-    "symbol": "ATSC-BSG017OO-00",
-    "date": "1405/09/23",
-    "base_price": "799297",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع ذوب آهن اطلس تجارت سهند",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:18",
-    "matched_targets": [
-      "شمش - ذوب آهن اصفهان"
-    ]
-  },
-  {
     "supplier": "فولاد خوزستان",
     "producer": "فولاد خوزستان",
     "product": "شمش بلوم (150*150)5SP",
@@ -60,163 +16,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:18",
+    "final_checked_at": "2026-12-14 15:32:04",
     "matched_targets": [
       "شمش - فولاد خوزستان"
-    ]
-  },
-  {
-    "supplier": "آهن و فولاد ارفع",
-    "producer": "آهن و فولاد ارفع",
-    "product": "شمش بلوم (150*150)5SP",
-    "symbol": "AISC-BSG194X-00",
-    "date": "1405/09/23",
-    "base_price": "830331",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "3000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "آهن و فولاد ارفع",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:22",
-    "matched_targets": [
-      "شمش - ارفع"
-    ]
-  },
-  {
-    "supplier": "ذوب آهن جم تبریز",
-    "producer": "ذوب آهن جم تبریز",
-    "product": "شمش بلوم (150*150)5SP",
-    "symbol": "ZAJT-BSG194X-00",
-    "date": "1405/09/23",
-    "base_price": "794846",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "ذوب آهن جم تبریز",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:22",
-    "matched_targets": [
-      "شمش - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "فولاد غدیر نی ریز",
-    "producer": "فولاد غدیر نی ریز",
-    "product": "شمش بلوم (150*150)5SP",
-    "symbol": "NGHS-BSG194X-00",
-    "date": "1405/09/23",
-    "base_price": "833108",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "2000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد غدیر نی ریز",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:26",
-    "matched_targets": [
-      "شمش - نی ریز"
-    ]
-  },
-  {
-    "supplier": "شرکت فولاد زرند ایرانیان",
-    "producer": "شرکت فولاد زرند ایرانیان",
-    "product": "شمش بلوم (150*150)5SP",
-    "symbol": "FZI-BSG194X-00",
-    "date": "1405/09/23",
-    "base_price": "794846",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت فولاد زرند ایرانیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:26",
-    "matched_targets": [
-      "شمش - زرند"
-    ]
-  },
-  {
-    "supplier": "شرکت فولاد زرند ایرانیان",
-    "producer": "شرکت فولاد زرند ایرانیان",
-    "product": "شمش بلوم (150*150)3SP",
-    "symbol": "FZI-BSG324X-00",
-    "date": "1405/09/23",
-    "base_price": "794846",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت فولاد زرند ایرانیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:26",
-    "matched_targets": [
-      "شمش - زرند"
-    ]
-  },
-  {
-    "supplier": "فولاد سیرجان ایرانیان",
-    "producer": "فولاد سیرجان ایرانیان",
-    "product": "شمش بلوم (150*150)5SP",
-    "symbol": "SIS-BSG194X-00",
-    "date": "1405/09/23",
-    "base_price": "832821",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1500",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد سیرجان ایرانیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:26",
-    "matched_targets": [
-      "شمش - زرند"
-    ]
-  },
-  {
-    "supplier": "ذوب آهن یاقوت بناب",
-    "producer": "ذوب آهن یاقوت بناب",
-    "product": "شمش بلوم (150*150)5SP",
-    "symbol": "YBSC-BSG194X-00",
-    "date": "1405/09/23",
-    "base_price": "794846",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "600",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "ذوب آهن یاقوت بناب",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-14 15:16:30",
-    "matched_targets": [
-      "شمش - ذوب آهن اصفهان"
     ]
   },
   {
@@ -280,7 +82,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-14 15:00:48",
+    "final_checked_at": "2026-12-14 15:32:30",
     "matched_targets": [
       "گندله - چادرملو"
     ]
@@ -302,7 +104,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-14 15:00:48",
+    "final_checked_at": "2026-12-14 15:32:30",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -390,9 +192,251 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-14 15:00:48",
+    "final_checked_at": "2026-12-14 15:32:30",
     "matched_targets": [
       "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "CHMI-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "833108",
+    "final_price": "925076",
+    "diff_percent": 11.04,
+    "volume": "15325",
+    "demand": "21125",
+    "traded_volume": "15325",
+    "settlement": "نقدی",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:34",
+    "matched_targets": [
+      "شمش - چادرملو"
+    ]
+  },
+  {
+    "supplier": "مجتمع ذوب آهن اطلس تجارت سهند",
+    "producer": "مجتمع ذوب آهن اطلس تجارت سهند",
+    "product": "شمش بلوم (125*125)5SP",
+    "symbol": "ATSC-BSG017OO-00",
+    "date": "1405/09/23",
+    "base_price": "799297",
+    "final_price": "903325",
+    "diff_percent": 13.01,
+    "volume": "300",
+    "demand": "425",
+    "traded_volume": "300",
+    "settlement": "نقدی",
+    "broker": "پویان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:34",
+    "matched_targets": [
+      "شمش - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "فولاد خوزستان",
+    "producer": "فولاد خوزستان",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "KSC-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "833108",
+    "final_price": "1017297",
+    "diff_percent": 22.11,
+    "volume": "5000",
+    "demand": "7600",
+    "traded_volume": "5000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "توسعه نماد",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:34",
+    "matched_targets": [
+      "شمش - فولاد خوزستان"
+    ]
+  },
+  {
+    "supplier": "آهن و فولاد ارفع",
+    "producer": "آهن و فولاد ارفع",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "AISC-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "830331",
+    "final_price": "937063",
+    "diff_percent": 12.85,
+    "volume": "3000",
+    "demand": "4880",
+    "traded_volume": "3000",
+    "settlement": "نقدی",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:38",
+    "matched_targets": [
+      "شمش - ارفع"
+    ]
+  },
+  {
+    "supplier": "ذوب آهن جم تبریز",
+    "producer": "ذوب آهن جم تبریز",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "ZAJT-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "794846",
+    "final_price": "966757",
+    "diff_percent": 21.63,
+    "volume": "1000",
+    "demand": "2450",
+    "traded_volume": "1000",
+    "settlement": "نقدی",
+    "broker": "یزدان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:38",
+    "matched_targets": [
+      "شمش - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "فولاد غدیر نی ریز",
+    "producer": "فولاد غدیر نی ریز",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "NGHS-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "833108",
+    "final_price": "915889",
+    "diff_percent": 9.94,
+    "volume": "2000",
+    "demand": "3725",
+    "traded_volume": "2000",
+    "settlement": "نقدی",
+    "broker": "آرمون بورس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:38",
+    "matched_targets": [
+      "شمش - نی ریز"
+    ]
+  },
+  {
+    "supplier": "فولاد غدیر نی ریز",
+    "producer": "فولاد غدیر نی ریز",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "NGHS-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "833108",
+    "final_price": "1103767",
+    "diff_percent": 32.49,
+    "volume": "2000",
+    "demand": "3475",
+    "traded_volume": "2000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "آرمون بورس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:38",
+    "matched_targets": [
+      "شمش - نی ریز"
+    ]
+  },
+  {
+    "supplier": "شرکت فولاد زرند ایرانیان",
+    "producer": "شرکت فولاد زرند ایرانیان",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "FZI-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "794846",
+    "final_price": "940912",
+    "diff_percent": 18.38,
+    "volume": "1000",
+    "demand": "2700",
+    "traded_volume": "1000",
+    "settlement": "نقدی",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:38",
+    "matched_targets": [
+      "شمش - زرند"
+    ]
+  },
+  {
+    "supplier": "شرکت فولاد زرند ایرانیان",
+    "producer": "شرکت فولاد زرند ایرانیان",
+    "product": "شمش بلوم (150*150)3SP",
+    "symbol": "FZI-BSG324X-00",
+    "date": "1405/09/23",
+    "base_price": "794846",
+    "final_price": "958958",
+    "diff_percent": 20.65,
+    "volume": "1000",
+    "demand": "3025",
+    "traded_volume": "1000",
+    "settlement": "نقدی",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:38",
+    "matched_targets": [
+      "شمش - زرند"
+    ]
+  },
+  {
+    "supplier": "فولاد سیرجان ایرانیان",
+    "producer": "فولاد سیرجان ایرانیان",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "SIS-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "832821",
+    "final_price": "936967",
+    "diff_percent": 12.51,
+    "volume": "1500",
+    "demand": "3375",
+    "traded_volume": "1500",
+    "settlement": "نقدی",
+    "broker": "آفتاب درخشان خاورمیانه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:38",
+    "matched_targets": [
+      "شمش - زرند"
+    ]
+  },
+  {
+    "supplier": "ذوب آهن یاقوت بناب",
+    "producer": "ذوب آهن یاقوت بناب",
+    "product": "شمش بلوم (150*150)5SP",
+    "symbol": "YBSC-BSG194X-00",
+    "date": "1405/09/23",
+    "base_price": "794846",
+    "final_price": "948299",
+    "diff_percent": 19.31,
+    "volume": "600",
+    "demand": "925",
+    "traded_volume": "600",
+    "settlement": "نقدی",
+    "broker": "هوشمند رابین",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-14 15:32:42",
+    "matched_targets": [
+      "شمش - ذوب آهن اصفهان"
     ]
   },
   {
