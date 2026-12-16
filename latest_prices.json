@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:35",
+    "final_checked_at": "2026-12-16 15:00:44",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -38,7 +38,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:35",
+    "final_checked_at": "2026-12-16 15:00:44",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -60,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:35",
+    "final_checked_at": "2026-12-16 15:00:44",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -82,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:35",
+    "final_checked_at": "2026-12-16 15:00:44",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -104,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:35",
+    "final_checked_at": "2026-12-16 15:00:44",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -126,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:39",
+    "final_checked_at": "2026-12-16 15:00:48",
     "matched_targets": [
       "میلگرد - فولاد خراسان"
     ]
@@ -148,7 +148,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:43",
+    "final_checked_at": "2026-12-16 15:00:52",
     "matched_targets": [
       "میلگرد - فولاد بافق"
     ]
@@ -170,75 +170,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:48",
+    "final_checked_at": "2026-12-16 15:00:56",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
-    ]
-  },
-  {
-    "supplier": "فولاد روهینا جنوب",
-    "producer": "فولاد روهینا جنوب",
-    "product": "میلگرد 22تا32-A3",
-    "symbol": "FROJ-HREEEEA3B-00",
-    "date": "1405/09/25",
-    "base_price": "1120451",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "902",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد روهینا جنوب",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:48",
-    "matched_targets": [
-      "میلگرد - روهینا"
-    ]
-  },
-  {
-    "supplier": "فولاد روهینا جنوب",
-    "producer": "فولاد روهینا جنوب",
-    "product": "میلگرد طول کوتاه 14تا20-A3",
-    "symbol": "FROJ-MREEEEA3BN-00",
-    "date": "1405/09/25",
-    "base_price": "1086837",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "198",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد روهینا جنوب",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:48",
-    "matched_targets": [
-      "میلگرد - روهینا"
-    ]
-  },
-  {
-    "supplier": "فولاد روهینا جنوب",
-    "producer": "فولاد روهینا جنوب",
-    "product": "میلگرد طول کوتاه 32تا22-A3",
-    "symbol": "FROJ-HREEEEA3BN-00",
-    "date": "1405/09/25",
-    "base_price": "1086837",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "88",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد روهینا جنوب",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:48",
-    "matched_targets": [
-      "میلگرد - روهینا"
     ]
   },
   {
@@ -258,31 +192,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:48",
+    "final_checked_at": "2026-12-16 15:00:56",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "فولاد جهان آرا اروند",
-    "producer": "فولاد جهان آرا اروند",
-    "product": "تختال C",
-    "symbol": "AJSC-SSG09XROA-00",
-    "date": "1405/09/25",
-    "base_price": "1069895",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "540",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد جهان آرا اروند",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:48",
-    "matched_targets": [
-      "تختال - جهان آرا"
     ]
   },
   {
@@ -302,31 +214,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:52",
+    "final_checked_at": "2026-12-16 15:01:01",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "فولاد جهان آرا اروند",
-    "producer": "فولاد جهان آرا اروند",
-    "product": "تختال C",
-    "symbol": "AJSC-SSG09XROA-00",
-    "date": "1405/09/25",
-    "base_price": "1069895",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "7500",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد جهان آرا اروند",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:52",
-    "matched_targets": [
-      "تختال - جهان آرا"
     ]
   },
   {
@@ -346,73 +236,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:52",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "فولاد کاوه اروند",
-    "producer": "فولاد کاوه اروند",
-    "product": "میلگرد 16",
-    "symbol": "AKST-MRNENNA3B-00",
-    "date": "1405/09/25",
-    "base_price": "1092210",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1518",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد کاوه اروند",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:52",
-    "matched_targets": [
-      "میلگرد - کاوه اروند"
-    ]
-  },
-  {
-    "supplier": "گروه صنایع فولاد صبح پارسیان",
-    "producer": "گروه صنایع فولاد صبح پارسیان",
-    "product": "میلگرد 22 و 25",
-    "symbol": "SPSG-HREENNA3B-00",
-    "date": "1405/09/25",
-    "base_price": "1081401",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "792",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "گروه صنایع فولاد صبح پارسیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:56",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "گروه صنایع فولاد صبح پارسیان",
-    "producer": "گروه صنایع فولاد صبح پارسیان",
-    "product": "میلگرد 14تا20-A3",
-    "symbol": "SPSG-MREEEEA3B-00",
-    "date": "1405/09/25",
-    "base_price": "1081401",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1920",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "گروه صنایع فولاد صبح پارسیان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:56",
+    "final_checked_at": "2026-12-16 15:01:01",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -434,7 +258,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:56",
+    "final_checked_at": "2026-12-16 15:01:05",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -456,53 +280,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:56",
+    "final_checked_at": "2026-12-16 15:01:05",
     "matched_targets": [
       "تختال - فولاد خوزستان"
-    ]
-  },
-  {
-    "supplier": "مجتمع فولاد ظفر بناب",
-    "producer": "مجتمع فولاد ظفر بناب",
-    "product": "میلگرد 22 و 25",
-    "symbol": "ZBS-HREENNA3B-00",
-    "date": "1405/09/25",
-    "base_price": "1093190",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1464",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع فولاد ظفر بناب",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:56",
-    "matched_targets": [
-      "میلگرد - صنعت بناب"
-    ]
-  },
-  {
-    "supplier": "مجتمع فولاد ظفر بناب",
-    "producer": "مجتمع فولاد ظفر بناب",
-    "product": "میلگرد طول کوتاه 14 و 16-A3",
-    "symbol": "ZBS-MREENNA3BN-00",
-    "date": "1405/09/25",
-    "base_price": "1060394",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "336",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع فولاد ظفر بناب",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-16 14:44:56",
-    "matched_targets": [
-      "میلگرد - صنعت بناب"
     ]
   },
   {
@@ -522,7 +302,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -544,7 +324,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -566,7 +346,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -588,7 +368,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -610,7 +390,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -632,7 +412,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -654,7 +434,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -676,7 +456,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:05",
+    "final_checked_at": "2026-12-16 15:01:15",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -698,7 +478,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:09",
+    "final_checked_at": "2026-12-16 15:01:19",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -720,7 +500,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:09",
+    "final_checked_at": "2026-12-16 15:01:19",
     "matched_targets": [
       "میلگرد - صنعت بناب"
     ]
@@ -742,7 +522,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - فولاد بافق"
     ]
@@ -764,7 +544,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
     ]
@@ -786,7 +566,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -808,7 +588,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -830,7 +610,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -896,7 +676,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -918,7 +698,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -940,7 +720,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -962,7 +742,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -984,7 +764,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-16 14:45:09",
+    "final_checked_at": "2026-12-16 15:01:19",
     "matched_targets": [
       "میلگرد - فولاد خراسان"
     ]
@@ -1006,7 +786,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-16 14:45:09",
+    "final_checked_at": "2026-12-16 15:01:19",
     "matched_targets": [
       "میلگرد - فولاد خراسان"
     ]
@@ -1028,7 +808,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-16 14:45:09",
+    "final_checked_at": "2026-12-16 15:01:19",
     "matched_targets": [
       "میلگرد - فولاد خراسان"
     ]
@@ -1050,7 +830,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-16 14:45:17",
+    "final_checked_at": "2026-12-16 15:01:27",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -1072,7 +852,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-16 14:45:17",
+    "final_checked_at": "2026-12-16 15:01:27",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -1094,7 +874,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-16 14:45:17",
+    "final_checked_at": "2026-12-16 15:01:27",
     "matched_targets": [
       "میلگرد - جهان فولاد سیرجان"
     ]
@@ -1116,7 +896,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-16 14:45:21",
+    "final_checked_at": "2026-12-16 15:01:36",
     "matched_targets": [
       "میلگرد - سرمد"
     ]
@@ -1138,7 +918,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:09",
+    "final_checked_at": "2026-12-16 15:01:19",
     "matched_targets": [
       "میلگرد - فولاد بافق"
     ]
@@ -1160,7 +940,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:13",
+    "final_checked_at": "2026-12-16 15:01:23",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -1182,7 +962,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:17",
+    "final_checked_at": "2026-12-16 15:01:27",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -1204,7 +984,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:17",
+    "final_checked_at": "2026-12-16 15:01:27",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -1226,7 +1006,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:17",
+    "final_checked_at": "2026-12-16 15:01:27",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -1248,7 +1028,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:21",
+    "final_checked_at": "2026-12-16 15:01:31",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
     ]
@@ -1270,9 +1050,317 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-16 14:45:21",
+    "final_checked_at": "2026-12-16 15:01:36",
     "matched_targets": [
       "میلگرد - سرمد"
+    ]
+  },
+  {
+    "supplier": "جهان فولاد سیرجان",
+    "producer": "جهان فولاد سیرجان",
+    "product": "میلگرد طول کوتاه 14تا20-A3",
+    "symbol": "SJS-MREEEEA3BN-00",
+    "date": "1405/09/25",
+    "base_price": "1040000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:27",
+    "matched_targets": [
+      "میلگرد - جهان فولاد سیرجان"
+    ]
+  },
+  {
+    "supplier": "جهان فولاد سیرجان",
+    "producer": "جهان فولاد سیرجان",
+    "product": "میلگرد طول کوتاه 32تا22-A3",
+    "symbol": "SJS-HREEEEA3BN-00",
+    "date": "1405/09/25",
+    "base_price": "1040000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "100",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:27",
+    "matched_targets": [
+      "میلگرد - جهان فولاد سیرجان"
+    ]
+  },
+  {
+    "supplier": "فولاد روهینا جنوب",
+    "producer": "فولاد روهینا جنوب",
+    "product": "میلگرد 22تا32-A3",
+    "symbol": "FROJ-HREEEEA3B-00",
+    "date": "1405/09/25",
+    "base_price": "1120451",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "902",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "حافظ",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:31",
+    "matched_targets": [
+      "میلگرد - روهینا"
+    ]
+  },
+  {
+    "supplier": "فولاد روهینا جنوب",
+    "producer": "فولاد روهینا جنوب",
+    "product": "میلگرد طول کوتاه 14تا20-A3",
+    "symbol": "FROJ-MREEEEA3BN-00",
+    "date": "1405/09/25",
+    "base_price": "1086837",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "198",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "حافظ",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:31",
+    "matched_targets": [
+      "میلگرد - روهینا"
+    ]
+  },
+  {
+    "supplier": "فولاد روهینا جنوب",
+    "producer": "فولاد روهینا جنوب",
+    "product": "میلگرد طول کوتاه 32تا22-A3",
+    "symbol": "FROJ-HREEEEA3BN-00",
+    "date": "1405/09/25",
+    "base_price": "1086837",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "88",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "حافظ",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:31",
+    "matched_targets": [
+      "میلگرد - روهینا"
+    ]
+  },
+  {
+    "supplier": "فولاد روهینا جنوب",
+    "producer": "فولاد روهینا جنوب",
+    "product": "میلگرد 14تا20-A3",
+    "symbol": "FROJ-MREEEEA3B-00",
+    "date": "1405/09/25",
+    "base_price": "1120451",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "2112",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "حافظ",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:31",
+    "matched_targets": [
+      "میلگرد - روهینا"
+    ]
+  },
+  {
+    "supplier": "فولاد جهان آرا اروند",
+    "producer": "فولاد جهان آرا اروند",
+    "product": "تختال C",
+    "symbol": "AJSC-SSG09XROA-00",
+    "date": "1405/09/25",
+    "base_price": "1069895",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "540",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "بانک کشاورزی",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:31",
+    "matched_targets": [
+      "تختال - جهان آرا"
+    ]
+  },
+  {
+    "supplier": "فولاد جهان آرا اروند",
+    "producer": "فولاد جهان آرا اروند",
+    "product": "تختال C",
+    "symbol": "AJSC-SSG09XROA-00",
+    "date": "1405/09/25",
+    "base_price": "1069895",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "7500",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "بانک کشاورزی",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:31",
+    "matched_targets": [
+      "تختال - جهان آرا"
+    ]
+  },
+  {
+    "supplier": "فولاد کاوه اروند",
+    "producer": "فولاد کاوه اروند",
+    "product": "میلگرد 16",
+    "symbol": "AKST-MRNENNA3B-00",
+    "date": "1405/09/25",
+    "base_price": "1092210",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "1518",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "بورس بهگزین",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:31",
+    "matched_targets": [
+      "میلگرد - کاوه اروند"
+    ]
+  },
+  {
+    "supplier": "گروه صنایع فولاد صبح پارسیان",
+    "producer": "گروه صنایع فولاد صبح پارسیان",
+    "product": "میلگرد 22 و 25",
+    "symbol": "SPSG-HREENNA3B-00",
+    "date": "1405/09/25",
+    "base_price": "1081401",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "792",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "پارسیان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:36",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "گروه صنایع فولاد صبح پارسیان",
+    "producer": "گروه صنایع فولاد صبح پارسیان",
+    "product": "میلگرد 14تا20-A3",
+    "symbol": "SPSG-MREEEEA3B-00",
+    "date": "1405/09/25",
+    "base_price": "1081401",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "1920",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "پارسیان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:36",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "فولاد خوزستان",
+    "producer": "فولاد خوزستان",
+    "product": "تختال C",
+    "symbol": "KSC-SSG09XROA-00",
+    "date": "1405/09/25",
+    "base_price": "1069895",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "15000",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی / اعتباری",
+    "broker": "توسعه نماد",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:36",
+    "matched_targets": [
+      "تختال - فولاد خوزستان"
+    ]
+  },
+  {
+    "supplier": "مجتمع فولاد ظفر بناب",
+    "producer": "مجتمع فولاد ظفر بناب",
+    "product": "میلگرد 22 و 25",
+    "symbol": "ZBS-HREENNA3B-00",
+    "date": "1405/09/25",
+    "base_price": "1093190",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "1464",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "کارآمد",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:36",
+    "matched_targets": [
+      "میلگرد - صنعت بناب"
+    ]
+  },
+  {
+    "supplier": "مجتمع فولاد ظفر بناب",
+    "producer": "مجتمع فولاد ظفر بناب",
+    "product": "میلگرد طول کوتاه 14 و 16-A3",
+    "symbol": "ZBS-MREENNA3BN-00",
+    "date": "1405/09/25",
+    "base_price": "1060394",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "336",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "کارآمد",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-16 15:01:36",
+    "matched_targets": [
+      "میلگرد - صنعت بناب"
     ]
   },
   {
