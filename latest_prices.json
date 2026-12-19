@@ -1,137 +1,5 @@
 [
   {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "میلگرد کلاف 5.5-3sp",
-    "symbol": "PSC-SW5532-00",
-    "date": "1405/09/28",
-    "base_price": "1140000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:13",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "میلگرد کلاف 5.5-RST34_2",
-    "symbol": "PSC-SW5549-00",
-    "date": "1405/09/28",
-    "base_price": "1200000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:13",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "شمش بلوم آلیاژ 55Cr3",
-    "symbol": "PSC-BSO78OO-00",
-    "date": "1405/09/28",
-    "base_price": "1344215",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:13",
-    "matched_targets": [
-      "شمش - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "ذوب آهن جم تبریز",
-    "producer": "ذوب آهن جم تبریز",
-    "product": "شمش بلوم (150*150)C72D2",
-    "symbol": "ZAJT-BSO384X-00",
-    "date": "1405/09/28",
-    "base_price": "1128013",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "360",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "ذوب آهن جم تبریز",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
-    "matched_targets": [
-      "شمش - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "مجتمع ذوب آهن و نورد کرمان",
-    "producer": "مجتمع ذوب آهن و نورد کرمان",
-    "product": "میلگرد کلاف 5.5-3sp",
-    "symbol": "KSRC-SW5532-00",
-    "date": "1405/09/28",
-    "base_price": "1128013",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع ذوب آهن و نورد کرمان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
-    "supplier": "مجتمع ذوب آهن و نورد کرمان",
-    "producer": "مجتمع ذوب آهن و نورد کرمان",
-    "product": "میلگرد کلاف A1-8",
-    "symbol": "KSRC-LRENNA1A-00",
-    "date": "1405/09/28",
-    "base_price": "1128013",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع ذوب آهن و نورد کرمان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
-    "matched_targets": [
-      "میلگرد - ذوب آهن اصفهان"
-    ]
-  },
-  {
     "supplier": "فولاد روهینا جنوب",
     "producer": "فولاد روهینا جنوب",
     "product": "میلگرد آلیاژ CK15",
@@ -148,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
+    "final_checked_at": "2026-12-19 13:28:51",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -170,31 +38,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
+    "final_checked_at": "2026-12-19 13:28:51",
     "matched_targets": [
       "میلگرد - روهینا"
-    ]
-  },
-  {
-    "supplier": "فولاد خوزستان",
-    "producer": "فولاد خوزستان",
-    "product": "شمش بلوم (150*150) RST34-2",
-    "symbol": "KSC-BSO494X-00",
-    "date": "1405/09/28",
-    "base_price": "977611",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "1250",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "فولاد خوزستان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
-    "matched_targets": [
-      "شمش - فولاد خوزستان"
     ]
   },
   {
@@ -214,29 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
-    "matched_targets": [
-      "شمش - ارفع"
-    ]
-  },
-  {
-    "supplier": "آهن و فولاد ارفع",
-    "producer": "آهن و فولاد ارفع",
-    "product": "شمش بلوم (150*150)B500B",
-    "symbol": "AISC-BSO824X-00",
-    "date": "1405/09/28",
-    "base_price": "980000",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "500",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "آهن و فولاد ارفع",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-19 13:13:17",
+    "final_checked_at": "2026-12-19 13:28:51",
     "matched_targets": [
       "شمش - ارفع"
     ]
@@ -258,7 +82,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-19 13:13:27",
+    "final_checked_at": "2026-12-19 13:29:00",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
     ]
@@ -280,9 +104,207 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-19 13:13:27",
+    "final_checked_at": "2026-12-19 13:29:00",
     "matched_targets": [
       "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "مجتمع ذوب آهن و نورد کرمان",
+    "producer": "مجتمع ذوب آهن و نورد کرمان",
+    "product": "میلگرد کلاف 5.5-3sp",
+    "symbol": "KSRC-SW5532-00",
+    "date": "1405/09/28",
+    "base_price": "1128013",
+    "final_price": "1129023",
+    "diff_percent": 0.09,
+    "volume": "300",
+    "demand": "400",
+    "traded_volume": "300",
+    "settlement": "نقدی",
+    "broker": "بانک سامان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-19 13:29:00",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "مجتمع ذوب آهن و نورد کرمان",
+    "producer": "مجتمع ذوب آهن و نورد کرمان",
+    "product": "میلگرد کلاف A1-8",
+    "symbol": "KSRC-LRENNA1A-00",
+    "date": "1405/09/28",
+    "base_price": "1128013",
+    "final_price": "1128013",
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "100",
+    "traded_volume": "100",
+    "settlement": "نقدی",
+    "broker": "بانک سامان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-19 13:29:00",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "فولاد خوزستان",
+    "producer": "فولاد خوزستان",
+    "product": "شمش بلوم (150*150) RST34-2",
+    "symbol": "KSC-BSO494X-00",
+    "date": "1405/09/28",
+    "base_price": "977611",
+    "final_price": "977611",
+    "diff_percent": 0.0,
+    "volume": "5000",
+    "demand": "3750",
+    "traded_volume": "3750",
+    "settlement": "نقدی",
+    "broker": "ستاره جنوب",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-19 13:29:00",
+    "matched_targets": [
+      "شمش - فولاد خوزستان"
+    ]
+  },
+  {
+    "supplier": "آهن و فولاد ارفع",
+    "producer": "آهن و فولاد ارفع",
+    "product": "شمش بلوم (150*150)B500B",
+    "symbol": "AISC-BSO824X-00",
+    "date": "1405/09/28",
+    "base_price": "980000",
+    "final_price": "980000",
+    "diff_percent": 0.0,
+    "volume": "2000",
+    "demand": "1500",
+    "traded_volume": "1500",
+    "settlement": "نقدی",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-19 13:29:00",
+    "matched_targets": [
+      "شمش - ارفع"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "میلگرد کلاف 5.5-3sp",
+    "symbol": "PSC-SW5532-00",
+    "date": "1405/09/28",
+    "base_price": "1140000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-19 13:29:04",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "میلگرد کلاف 5.5-RST34_2",
+    "symbol": "PSC-SW5549-00",
+    "date": "1405/09/28",
+    "base_price": "1200000",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-19 13:29:04",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "شمش بلوم آلیاژ 55Cr3",
+    "symbol": "PSC-BSO78OO-00",
+    "date": "1405/09/28",
+    "base_price": "1344215",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-19 13:29:04",
+    "matched_targets": [
+      "شمش - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "ذوب آهن جم تبریز",
+    "producer": "ذوب آهن جم تبریز",
+    "product": "شمش بلوم (150*150)C72D2",
+    "symbol": "ZAJT-BSO384X-00",
+    "date": "1405/09/28",
+    "base_price": "1128013",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "1500",
+    "demand": "360",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "یزدان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-19 13:29:04",
+    "matched_targets": [
+      "شمش - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "آهن و فولاد ارفع",
+    "producer": "آهن و فولاد ارفع",
+    "product": "شمش بلوم (150*150)B500B",
+    "symbol": "AISC-BSO824X-00",
+    "date": "1405/09/28",
+    "base_price": "1080000",
+    "final_price": "1080000",
+    "diff_percent": 0.0,
+    "volume": "2000",
+    "demand": "1500",
+    "traded_volume": "1500",
+    "settlement": "نقدی / اعتباری",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-19 13:29:04",
+    "matched_targets": [
+      "شمش - ارفع"
     ]
   },
   {
