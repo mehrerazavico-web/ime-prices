@@ -16,7 +16,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
+    "final_checked_at": "2026-12-27 15:39:46",
     "matched_targets": [
       "گندله - چادرملو"
     ]
@@ -38,53 +38,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
+    "final_checked_at": "2026-12-27 15:39:46",
     "matched_targets": [
       "گندله - چادرملو"
-    ]
-  },
-  {
-    "supplier": "شرکت معدنی وصنعتی چادرملو",
-    "producer": "شرکت معدنی وصنعتی چادرملو",
-    "product": "کنسانتره سنگ آهن",
-    "symbol": "CHMI-OAIOC-00",
-    "date": "1405/10/06",
-    "base_price": "157554",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "60000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت معدنی وصنعتی چادرملو",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
-    "matched_targets": [
-      "کنسانتره - چادرملو"
-    ]
-  },
-  {
-    "supplier": "شرکت معدنی وصنعتی چادرملو",
-    "producer": "شرکت معدنی وصنعتی چادرملو",
-    "product": "کنسانتره سنگ آهن",
-    "symbol": "CHMI-OAIOC-00",
-    "date": "1405/10/06",
-    "base_price": "157554",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "40000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "شرکت معدنی وصنعتی چادرملو",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
-    "matched_targets": [
-      "کنسانتره - چادرملو"
     ]
   },
   {
@@ -104,7 +60,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
+    "final_checked_at": "2026-12-27 15:39:46",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -126,7 +82,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
+    "final_checked_at": "2026-12-27 15:39:46",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -148,7 +104,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
+    "final_checked_at": "2026-12-27 15:39:46",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -170,7 +126,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
+    "final_checked_at": "2026-12-27 15:39:46",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -192,31 +148,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:15",
+    "final_checked_at": "2026-12-27 15:39:46",
     "matched_targets": [
       "گندله - گل گهر"
-    ]
-  },
-  {
-    "supplier": "مجتمع معدنی و صنعت آهن و فولاد بافق",
-    "producer": "مجتمع معدنی و صنعت آهن و فولاد بافق",
-    "product": "آهن اسفنجی",
-    "symbol": "BMIS-DRI-00",
-    "date": "1405/10/06",
-    "base_price": "474362",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "3000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "مجتمع معدنی و صنعت آهن و فولاد بافق",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:19",
-    "matched_targets": [
-      "آهن اسفنجی - فولاد بافق"
     ]
   },
   {
@@ -236,7 +170,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:23",
+    "final_checked_at": "2026-12-27 15:39:54",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -258,53 +192,9 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:23",
+    "final_checked_at": "2026-12-27 15:39:54",
     "matched_targets": [
       "میلگرد - روهینا"
-    ]
-  },
-  {
-    "supplier": "صنعت فولاد شادگان",
-    "producer": "صنعت فولاد شادگان",
-    "product": "آهن اسفنجی",
-    "symbol": "SSI-DRI-00",
-    "date": "1405/10/06",
-    "base_price": "474363",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "5000",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنعت فولاد شادگان",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:23",
-    "matched_targets": [
-      "آهن اسفنجی - شادگان"
-    ]
-  },
-  {
-    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "product": "شمش بلوم آلیاژ 55Cr3",
-    "symbol": "PSC-BSO78OO-00",
-    "date": "1405/10/06",
-    "base_price": "1323027",
-    "final_price": null,
-    "diff_percent": 0.0,
-    "volume": "300",
-    "demand": "در انتظار رقابت",
-    "traded_volume": "0",
-    "settlement": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
-    "broker": "",
-    "hall": "صنعتی",
-    "status": "در انتظار معامله",
-    "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:23",
-    "matched_targets": [
-      "شمش - ذوب آهن اصفهان"
     ]
   },
   {
@@ -324,7 +214,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:31",
+    "final_checked_at": "2026-12-27 15:40:02",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -346,7 +236,7 @@
     "hall": "صنعتی",
     "status": "در انتظار معامله",
     "trade_status": "در انتظار معامله",
-    "final_checked_at": "2026-12-27 15:23:31",
+    "final_checked_at": "2026-12-27 15:40:02",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -412,7 +302,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "میلگرد - فولاد خراسان"
     ]
@@ -434,7 +324,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "تختال - جهان آرا"
     ]
@@ -456,7 +346,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "کنسانتره - گهر زمین"
     ]
@@ -478,7 +368,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -500,7 +390,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "شمش - فولاد خوزستان"
     ]
@@ -522,7 +412,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "آهن اسفنجی - خلیج فارس"
     ]
@@ -544,7 +434,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "گندله - چادرملو"
     ]
@@ -566,7 +456,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -588,7 +478,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "گندله - صبانور"
     ]
@@ -610,7 +500,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "گندله - چادرملو"
     ]
@@ -632,7 +522,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -654,7 +544,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:45",
+    "final_checked_at": "2026-12-27 15:40:16",
     "matched_targets": [
       "میلگرد - روهینا"
     ]
@@ -676,7 +566,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "تختال - فولاد خوزستان"
     ]
@@ -698,7 +588,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "آهن اسفنجی - خلیج فارس"
     ]
@@ -720,7 +610,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "کنسانتره - چادرملو"
     ]
@@ -742,7 +632,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "کنسانتره - چادرملو"
     ]
@@ -764,7 +654,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "گندله - گهر زمین"
     ]
@@ -786,7 +676,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -808,7 +698,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:49",
+    "final_checked_at": "2026-12-27 15:40:20",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -830,7 +720,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "گندله - سناباد"
     ]
@@ -852,7 +742,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "گندله - زرند"
     ]
@@ -874,7 +764,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
     ]
@@ -896,7 +786,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
     ]
@@ -918,7 +808,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "گندله - اپال"
     ]
@@ -940,7 +830,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "گندله - سنگان خراسان"
     ]
@@ -962,7 +852,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "گندله - سنگان خراسان"
     ]
@@ -984,7 +874,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "کنسانتره - صبانور"
     ]
@@ -1006,7 +896,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "کنسانتره - احیای سپاهان"
     ]
@@ -1028,7 +918,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "کنسانتره - احیای سپاهان"
     ]
@@ -1094,7 +984,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:24:05",
+    "final_checked_at": "2026-12-27 15:40:36",
     "matched_targets": [
       "کنسانتره - گهر زمین"
     ]
@@ -1116,7 +1006,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-27 15:23:53",
+    "final_checked_at": "2026-12-27 15:40:24",
     "matched_targets": [
       "تختال - فولاد هرمزگان"
     ]
@@ -1248,7 +1138,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-27 15:24:01",
+    "final_checked_at": "2026-12-27 15:40:36",
     "matched_targets": [
       "شمش - ارفع"
     ]
@@ -1270,7 +1160,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-27 15:24:01",
+    "final_checked_at": "2026-12-27 15:40:36",
     "matched_targets": [
       "آهن اسفنجی - گل گهر"
     ]
@@ -1292,7 +1182,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-27 15:24:05",
+    "final_checked_at": "2026-12-27 15:40:36",
     "matched_targets": [
       "آهن اسفنجی - غدیر ایرانیان"
     ]
@@ -1314,7 +1204,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-27 15:24:05",
+    "final_checked_at": "2026-12-27 15:40:36",
     "matched_targets": [
       "آهن اسفنجی - جهان فولاد سیرجان"
     ]
@@ -1336,9 +1226,141 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "رقابتی",
     "trade_status": "رقابتی",
-    "final_checked_at": "2026-12-27 15:24:05",
+    "final_checked_at": "2026-12-27 15:40:36",
     "matched_targets": [
       "آهن اسفنجی - جهان فولاد سیرجان"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "کنسانتره سنگ آهن",
+    "symbol": "CHMI-OAIOC-00",
+    "date": "1405/10/06",
+    "base_price": "157554",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "40000",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-27 15:40:28",
+    "matched_targets": [
+      "کنسانتره - چادرملو"
+    ]
+  },
+  {
+    "supplier": "مجتمع معدنی و صنعت آهن و فولاد بافق",
+    "producer": "مجتمع معدنی و صنعت آهن و فولاد بافق",
+    "product": "آهن اسفنجی",
+    "symbol": "BMIS-DRI-00",
+    "date": "1405/10/06",
+    "base_price": "474362",
+    "final_price": "579782",
+    "diff_percent": 22.22,
+    "volume": "3000",
+    "demand": "5900",
+    "traded_volume": "3000",
+    "settlement": "نقدی",
+    "broker": "بانک ملت",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-27 15:40:28",
+    "matched_targets": [
+      "آهن اسفنجی - فولاد بافق"
+    ]
+  },
+  {
+    "supplier": "صنعت فولاد شادگان",
+    "producer": "صنعت فولاد شادگان",
+    "product": "آهن اسفنجی",
+    "symbol": "SSI-DRI-00",
+    "date": "1405/10/06",
+    "base_price": "474363",
+    "final_price": "485542",
+    "diff_percent": 2.36,
+    "volume": "5000",
+    "demand": "7700",
+    "traded_volume": "5000",
+    "settlement": "نقدی",
+    "broker": "ستاره جنوب",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-27 15:40:28",
+    "matched_targets": [
+      "آهن اسفنجی - شادگان"
+    ]
+  },
+  {
+    "supplier": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "producer": "صنایع فولاد آلیاژی پاسارگاد (مجتمع صنعتی ذوب آهن پاسارگاد)",
+    "product": "شمش بلوم آلیاژ 55Cr3",
+    "symbol": "PSC-BSO78OO-00",
+    "date": "1405/10/06",
+    "base_price": "1323027",
+    "final_price": null,
+    "diff_percent": 0.0,
+    "volume": "300",
+    "demand": "0",
+    "traded_volume": "0",
+    "settlement": "نقدی",
+    "broker": "توانا",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "بدون معامله",
+    "trade_status": "بدون معامله",
+    "final_checked_at": "2026-12-27 15:40:28",
+    "matched_targets": [
+      "شمش - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "مجتمع ذوب آهن و نورد کرمان",
+    "producer": "مجتمع ذوب آهن و نورد کرمان",
+    "product": "میلگرد کلاف 5.5-3sp",
+    "symbol": "KSRC-SW5532-00",
+    "date": "1405/10/06",
+    "base_price": "1110233",
+    "final_price": "1127833",
+    "diff_percent": 1.59,
+    "volume": "300",
+    "demand": "650",
+    "traded_volume": "300",
+    "settlement": "نقدی",
+    "broker": "بانک سامان",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "رقابتی",
+    "trade_status": "رقابتی",
+    "final_checked_at": "2026-12-27 15:40:36",
+    "matched_targets": [
+      "میلگرد - ذوب آهن اصفهان"
+    ]
+  },
+  {
+    "supplier": "توسعه معدنی و صنعتی صبانور",
+    "producer": "توسعه معدنی و صنعتی صبانور",
+    "product": "گندله سنگ آهن",
+    "symbol": "SND-PELL-00",
+    "date": "1405/10/06",
+    "base_price": "219974",
+    "final_price": "219974",
+    "diff_percent": 0.0,
+    "volume": "16000",
+    "demand": "16000",
+    "traded_volume": "16000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "سی ولکس",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-27 15:40:36",
+    "matched_targets": [
+      "گندله - صبانور"
     ]
   },
   {
