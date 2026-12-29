@@ -170,7 +170,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-29 13:31:33",
+    "final_checked_at": "2026-12-29 15:40:37",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -192,7 +192,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-29 15:24:30",
+    "final_checked_at": "2026-12-29 15:40:41",
     "matched_targets": [
       "کنسانتره - شرق کاوه"
     ]
@@ -280,7 +280,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-29 15:24:22",
+    "final_checked_at": "2026-12-29 15:40:32",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -302,7 +302,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-29 15:24:22",
+    "final_checked_at": "2026-12-29 15:40:32",
     "matched_targets": [
       "گندله - گل گهر"
     ]
@@ -349,6 +349,50 @@
     "final_checked_at": "2026-12-29 15:24:26",
     "matched_targets": [
       "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "شرکت معدنی وصنعتی چادرملو",
+    "producer": "شرکت معدنی وصنعتی چادرملو",
+    "product": "گندله سنگ آهن",
+    "symbol": "CHMI-PELL-00",
+    "date": "1405/10/08",
+    "base_price": "217066",
+    "final_price": "217066",
+    "diff_percent": 0.0,
+    "volume": "5000",
+    "demand": "5000",
+    "traded_volume": "5000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-29 15:40:45",
+    "matched_targets": [
+      "گندله - چادرملو"
+    ]
+  },
+  {
+    "supplier": "فولاد خوزستان",
+    "producer": "فولاد خوزستان",
+    "product": "تختال C",
+    "symbol": "KSC-SSG09XROA-00",
+    "date": "1405/10/08",
+    "base_price": "1066271",
+    "final_price": "1066271",
+    "diff_percent": 0.0,
+    "volume": "1000",
+    "demand": "1000",
+    "traded_volume": "1000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "ستاره جنوب",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-29 15:40:45",
+    "matched_targets": [
+      "تختال - فولاد خوزستان"
     ]
   },
   {
