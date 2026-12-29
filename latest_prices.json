@@ -44,6 +44,50 @@
     ]
   },
   {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/10/08",
+    "base_price": "232210",
+    "final_price": "232210",
+    "diff_percent": 0.0,
+    "volume": "14000",
+    "demand": "14000",
+    "traded_volume": "14000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-29 10:21:52",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/10/08",
+    "base_price": "232210",
+    "final_price": "232210",
+    "diff_percent": 0.0,
+    "volume": "18000",
+    "demand": "18000",
+    "traded_volume": "18000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-29 10:21:52",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
     "supplier": "شرکت معدنی وصنعتی چادرملو",
     "producer": "شرکت معدنی وصنعتی چادرملو",
     "product": "گندله سنگ آهن",
