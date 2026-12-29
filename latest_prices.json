@@ -192,7 +192,7 @@
     "hall": "تالار صنعتی و معدنی",
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
-    "final_checked_at": "2026-12-29 14:03:50",
+    "final_checked_at": "2026-12-29 14:19:53",
     "matched_targets": [
       "کنسانتره - شرق کاوه"
     ]
@@ -259,6 +259,72 @@
     "status": "معامله با نرخ پایه",
     "trade_status": "معامله با نرخ پایه",
     "final_checked_at": "2026-12-29 14:03:46",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/10/08",
+    "base_price": "232210",
+    "final_price": "232210",
+    "diff_percent": 0.0,
+    "volume": "33000",
+    "demand": "33000",
+    "traded_volume": "33000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-29 14:19:45",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/10/08",
+    "base_price": "232210",
+    "final_price": "232210",
+    "diff_percent": 0.0,
+    "volume": "43000",
+    "demand": "43000",
+    "traded_volume": "43000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-29 14:19:45",
+    "matched_targets": [
+      "گندله - گل گهر"
+    ]
+  },
+  {
+    "supplier": "معدنی و صنعتی گل گهر",
+    "producer": "معدنی و صنعتی گل گهر",
+    "product": "گندله سنگ آهن",
+    "symbol": "GOLG-PELL-00",
+    "date": "1405/10/08",
+    "base_price": "232210",
+    "final_price": "232210",
+    "diff_percent": 0.0,
+    "volume": "12000",
+    "demand": "12000",
+    "traded_volume": "12000",
+    "settlement": "نقدی / اعتباری",
+    "broker": "بانک سپه",
+    "hall": "تالار صنعتی و معدنی",
+    "status": "معامله با نرخ پایه",
+    "trade_status": "معامله با نرخ پایه",
+    "final_checked_at": "2026-12-29 14:19:49",
     "matched_targets": [
       "گندله - گل گهر"
     ]
